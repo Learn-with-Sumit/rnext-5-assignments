@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "jamdani",
+    "name": "Jamdani & Sarees",
+    "nameBn": "জামদানি ও শাড়ি",
+    "origin": "Sonargaon & Tangail",
+    "tagline": "UNESCO & GI heritage handloom weaves crafted on wooden pit-looms",
+    "description": "Authentic Dhakai Jamdani sarees, translucent Bengal muslin dupattas, and handloom Tangail Tant weaves hand-crafted by master weavers across Narayanganj and Tangail.",
+    "coverImage": "images/jamdani/jamdani-01.jpg",
+    "productCount": 10
+  },
+  {
+    "slug": "kantha",
+    "name": "Nakshi Kantha",
+    "nameBn": "নকশী কাঁথা",
+    "origin": "Jamalpur & Jessore",
+    "tagline": "Heirloom running-stitch folk textiles by rural women artisan collectives",
+    "description": "Intricately hand-stitched Nakshi Kantha throws, narrative quilts, cushion covers, shawls, and tapestries carrying centuries-old motifs of rural Bengal.",
+    "coverImage": "images/kantha/kantha-01.jpg",
+    "productCount": 10
+  },
+  {
+    "slug": "pottery",
+    "name": "Pottery & Clay",
+    "nameBn": "মৃৎশিল্প ও মাটির পণ্য",
+    "origin": "Dhamrai & Rajshahi",
+    "tagline": "Wood-fired terracotta tableware, amphorae, and painted Shokher Hari",
+    "description": "Wheel-thrown alluvial river clay pottery, carved temple relief plaques, smoke-fired black pitchers, and hand-painted Rajshahi ceremonial pots.",
+    "coverImage": "images/pottery/pottery-01.jpg",
+    "productCount": 10
+  },
+  {
+    "slug": "bamboo",
+    "name": "Bamboo & Cane",
+    "nameBn": "বাঁশ ও বেতের শিল্প",
+    "origin": "Sylhet & Hill Tracts",
+    "tagline": "Sustainably harvested bamboo lighting, Sitalpati mats, and rattan homeware",
+    "description": "Handwoven Sylhet bamboo pendant lamps, glossy Sitalpati cool cane mats, braided rattan trays, and modern storage baskets crafted from eco-friendly natural fibers.",
+    "coverImage": "images/bamboo/bamboo-01.jpg",
+    "productCount": 10
+  },
+  {
+    "slug": "jute",
+    "name": "Jute Crafts",
+    "nameBn": "পাটজাত শিল্প",
+    "origin": "Faridpur & Pabna",
+    "tagline": "100% biodegradable Bengal golden fiber totes, rugs, and modern decor",
+    "description": "Structured braided golden jute totes, concentric floor rugs, boho macrame hangers, laptop sleeves, and table linens celebrating Bangladesh's Golden Fiber.",
+    "coverImage": "images/jute/jute-01.jpg",
+    "productCount": 10
+  },
+  {
+    "slug": "jewelry",
+    "name": "Handmade Jewelry & Gifts",
+    "nameBn": "হস্তনির্মিত গহনা ও উপহার",
+    "origin": "Dhaka & Nationwide",
+    "tagline": "Terracotta ornaments, Dokra brass jewelry, and curated festival gift hampers",
+    "description": "Kiln-baked terracotta and antique brass jewelry, lost-wax Dokra cuffs, hand-bound Kantha journals, and scheduled palm-box festive gift hampers.",
+    "coverImage": "images/jewelry/jewelry-01.jpg",
+    "productCount": 10
+  }
+]

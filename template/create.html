@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Add New Handcrafted Product — DeshiCraft Artisan Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+        <!-- LUXURY CENTERED-LOGO EDITORIAL HEADER (Aesop / Sabyasachi Style) -->
+    <header class="sticky top-0 z-40 dc-editorial-header border-b border-stone/80">
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="h-[78px] grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+          <!-- Left: Minimal Nav Links & Mobile Trigger -->
+          <div class="flex items-center gap-4">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+              aria-label="Toggle navigation menu"
+              class="lg:hidden inline-flex items-center justify-center size-10 -ml-2 rounded-full text-ink hover:bg-sand transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 stroke-[1.6]"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+            </button>
+
+            <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-7">
+              <a href="./index.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Home</a><a href="./products.html" class="dc-nav-link dc-mega-trigger inline-flex items-center gap-1 text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium"><span>Collection</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="dc-mega-chevron size-3.5 opacity-70"><path d="m6 9 6 6 6-6" /></svg></a><a href="./create.html" aria-current="page" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-ink font-semibold">Add Craft</a><a href="./manageList.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Inventory</a><a href="./bookings.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Orders</a>
+            </nav>
+          </div>
+
+          <!-- Center: Sculpted DeshiCraft Crown Logo -->
+          <a href="./index.html" class="justify-self-center flex items-center gap-3 group">
+            <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+                <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#122B23" />
+                <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#122B23" />
+                <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#A63D1E" />
+                <circle cx="22" cy="20.4" r="1.75" fill="#C4903A" />
+                <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#C4903A" />
+              </svg>
+            </span>
+            <span class="leading-none">
+              <span class="block font-display text-[1.75rem] font-semibold tracking-[-0.025em] text-ink">Deshi<span class="italic font-medium text-terracotta">Craft</span></span>
+              <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-muted mt-1">Bengal Craft Atelier</span>
+            </span>
+          </a>
+
+          <!-- Right: Open Minimal Actions with 1px Hairlines -->
+          <div class="flex items-center justify-end gap-1 sm:gap-1.5">
+            <button
+              type="button"
+              commandfor="dc-quick-search" command="show-modal"
+              aria-label="Search crafts (⌘K)"
+              title="Search crafts (⌘K)"
+              class="inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            </button>
+
+            <button
+              type="button"
+              aria-pressed="false"
+              class="hidden sm:inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-semibold text-muted hover:bg-sand hover:text-ink transition-colors cursor-pointer"
+            >
+              <span>EN</span>
+            </button>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./wishlist.html" aria-label="Wishlist" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-brass text-white text-[9px] font-bold flex items-center justify-center tabular-nums">4</span>
+            </a>
+
+            <a href="./cart.html" aria-label="Craft Bag" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-terracotta text-white text-[9px] font-bold flex items-center justify-center tabular-nums">3</span>
+            </a>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./profile.html" class="hidden sm:inline-flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-sand transition-colors" aria-label="Artisan Profile">
+              <span class="size-7 rounded-full bg-forest text-ivory text-[11px] font-bold flex items-center justify-center">HR</span>
+              <span class="text-xs font-semibold text-ink hidden md:inline">Studio</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Craft Collection Mega-Dropdown -->
+        <div id="dc-collection-mega" class="dc-mega-panel max-lg:hidden absolute inset-x-0 top-full pt-2 px-4 sm:px-6 lg:px-8 z-50">
+          <div class="mx-auto max-w-5xl rounded-3xl bg-linen/98 backdrop-blur-2xl border border-stone shadow-[0_32px_70px_-20px_rgba(23,20,18,0.18)] p-6 lg:p-7">
+            <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+              <!-- 6 Visual Craft Category Cards -->
+              <div class="lg:col-span-8 space-y-4">
+                <div class="flex items-center justify-between border-b border-stone/80 pb-3">
+                  <p class="text-[10.5px] font-bold uppercase tracking-[0.22em] text-terracotta">Shop by Craft Heritage</p>
+                  <a href="./products.html" class="text-xs font-semibold text-ink hover:text-terracotta transition-colors">View All Collection →</a>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-2.5">
+                  <a href="./products.html?category=jamdani" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jamdani/jamdani-01.jpg" alt="Jamdani &amp; Sarees" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jamdani &amp; Sarees</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sonargaon &amp; Tangail · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=kantha" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/kantha/kantha-01.jpg" alt="Nakshi Kantha" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Nakshi Kantha</p>
+                      <p class="text-[11px] text-muted mt-0.5">Jamalpur &amp; Jessore · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=pottery" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/pottery/pottery-01.jpg" alt="Pottery &amp; Clay" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Pottery &amp; Clay</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhamrai &amp; Rajshahi · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=bamboo" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/bamboo/bamboo-01.jpg" alt="Bamboo &amp; Cane" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Bamboo &amp; Cane</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sylhet &amp; Hill Tracts · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jute" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jute/jute-01.jpg" alt="Jute Crafts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jute Crafts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Faridpur &amp; Pabna · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jewelry" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jewelry/jewelry-01.jpg" alt="Handmade Jewelry &amp; Gifts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Handmade Jewelry &amp; Gifts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhaka &amp; Nationwide · 10 pieces</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Editorial Gift Spotlight -->
+              <a href="./details.html" class="lg:col-span-4 group relative rounded-2xl overflow-hidden bg-sand min-h-[210px] flex flex-col justify-end p-5">
+                <img src="../data/images/jewelry/jewelry-02.jpg" alt="Poush Curated Bengal Artisan Gift Box" fetchpriority="low" loading="lazy" width="320" height="240" class="absolute inset-0 w-full h-full object-cover craft-img-zoom" />
+                <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 to-transparent"></div>
+                <div class="relative z-10 text-ivory space-y-1">
+                  <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brass">Scheduled Gifting</span>
+                  <p class="font-display text-2xl font-medium leading-tight">Poush Curated Bengal Artisan Gift Box</p>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-ivory/90 group-hover:text-brass pt-1 transition-colors">
+                    Discover Gift Box <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Mobile Drawer -->
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-stone/80 py-4 space-y-1.5">
+          <a href="./index.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Home</a><a href="./products.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Collection</a><a href="./create.html" class="block px-3.5 py-2.5 rounded-xl text-sm bg-sand text-ink font-semibold">Add Craft</a><a href="./manageList.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Inventory</a><a href="./bookings.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Orders</a>
+          <div class="pt-3 mt-2 border-t border-stone flex items-center gap-2">
+            <a href="./login.html" class="flex-1 text-center py-2.5 rounded-full border border-stone text-xs font-bold">Sign In</a>
+            <a href="./register.html" class="flex-1 text-center py-2.5 rounded-full bg-ink text-ivory text-xs font-bold">Join Guild</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="mb-8">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta mb-1.5">Artisan Studio · Sonargaon Weavers Guild</p>
+        <h1 class="font-display text-4xl sm:text-5xl font-medium tracking-[-0.02em] text-ink">Publish a Handcrafted Creation</h1>
+        <p class="text-sm text-muted mt-1">Upload studio photos via ImageKit, set accurate inventory count, and share the heritage story behind your piece.</p>
+      </div>
+
+      <form action="./manageList.html" method="POST" class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Form Sections -->
+        <div class="lg:col-span-8 space-y-6">
+          <!-- ImageKit Gallery Upload -->
+          <section class="rounded-3xl border border-stone bg-linen p-6 sm:p-7 space-y-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-display text-xl font-semibold text-ink">Craft Photography (ImageKit)</h2>
+              <span class="rounded-full bg-forest-soft px-3 py-1 text-[11px] font-bold text-forest">Up to 5 Images</span>
+            </div>
+
+            <label class="block rounded-2xl border-2 border-dashed border-stone bg-ivory hover:border-terracotta/60 transition-colors p-8 text-center cursor-pointer">
+              <input type="file" name="images" accept="image/*" multiple class="visually-hidden" />
+              <span class="mx-auto size-12 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-6"><path d="M12 13v8" /><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" /><path d="m8 17 4-4 4 4" /></svg>
+              </span>
+              <p class="text-sm font-semibold text-ink">Drop craft photos here or click to upload</p>
+              <p class="text-xs text-muted mt-1">Uploads directly to ImageKit · JPG, PNG, WebP up to 5MB each</p>
+            </label>
+
+            <!-- Uploaded Thumbnails Preview -->
+            <div class="grid grid-cols-4 gap-3 pt-1">
+              <div class="relative rounded-xl overflow-hidden border border-stone aspect-square bg-sand">
+                <img src="../data/images/jamdani/jamdani-01.jpg" alt="Uploaded cover preview" class="w-full h-full object-cover" />
+                <span class="absolute bottom-1.5 left-1.5 rounded bg-forest/90 px-1.5 py-0.5 text-[10px] font-semibold text-ivory">Cover</span>
+              </div>
+              <div class="relative rounded-xl overflow-hidden border border-stone aspect-square bg-sand">
+                <img src="../data/images/jamdani/jamdani-03.jpg" alt="Uploaded detail preview" class="w-full h-full object-cover" />
+              </div>
+              <div class="rounded-xl border border-dashed border-stone bg-ivory aspect-square flex items-center justify-center text-xs text-muted">+ Slot 3</div>
+              <div class="rounded-xl border border-dashed border-stone bg-ivory aspect-square flex items-center justify-center text-xs text-muted">+ Slot 4</div>
+            </div>
+          </section>
+
+          <!-- Core Craft Details -->
+          <section class="rounded-3xl border border-stone bg-linen p-6 sm:p-7 space-y-5">
+            <h2 class="font-display text-xl font-semibold text-ink border-b border-stone pb-3.5">Craft Specifications</h2>
+
+            <div class="space-y-1.5">
+              <label for="prod-title" class="block text-sm font-semibold text-ink">Product Title <span class="text-terracotta">*</span></label>
+              <input id="prod-title" name="title" type="text" required placeholder="e.g., Crimson Gold Dhakai Jamdani Saree" class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm text-ink" />
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="space-y-1.5">
+                <label for="prod-cat" class="block text-sm font-semibold text-ink">Craft Category <span class="text-terracotta">*</span></label>
+                <select id="prod-cat" name="category" required class="w-full h-12 rounded-xl border border-stone bg-ivory px-3.5 text-sm text-ink">
+                  <option value="jamdani">Jamdani &amp; Sarees</option>
+                  <option value="kantha">Nakshi Kantha</option>
+                  <option value="pottery">Pottery &amp; Clay</option>
+                  <option value="bamboo">Bamboo &amp; Cane</option>
+                  <option value="jute">Jute Crafts</option>
+                  <option value="jewelry">Handmade Jewelry &amp; Gifts</option>
+                </select>
+              </div>
+              <div class="space-y-1.5">
+                <label for="prod-price" class="block text-sm font-semibold text-ink">Price (BDT ৳) <span class="text-terracotta">*</span></label>
+                <input id="prod-price" name="price" type="text" inputmode="numeric" required placeholder="14800" class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm font-mono text-ink" />
+              </div>
+              <div class="space-y-1.5">
+                <label for="prod-stock" class="block text-sm font-semibold text-ink">Stock Quantity <span class="text-terracotta">*</span></label>
+                <input id="prod-stock" name="stock" type="number" min="0" required value="5" class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm font-mono text-ink" />
+              </div>
+            </div>
+
+            <!-- Craft Tags & Sizes -->
+            <fieldset class="space-y-2.5">
+              <legend class="text-sm font-semibold text-ink">Craft Badges &amp; Features</legend>
+              <div class="flex flex-wrap gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="tags" value="Handmade" checked class="peer visually-hidden" />
+                  <span class="inline-block rounded-full border border-stone bg-ivory px-3.5 py-1.5 text-xs font-semibold peer-checked:bg-terracotta peer-checked:text-ivory peer-checked:border-terracotta">Handmade</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="tags" value="Eco-Friendly" checked class="peer visually-hidden" />
+                  <span class="inline-block rounded-full border border-stone bg-ivory px-3.5 py-1.5 text-xs font-semibold peer-checked:bg-forest peer-checked:text-ivory peer-checked:border-forest">Eco-Friendly</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="tags" value="GI Product" class="peer visually-hidden" />
+                  <span class="inline-block rounded-full border border-stone bg-ivory px-3.5 py-1.5 text-xs font-semibold peer-checked:bg-forest peer-checked:text-ivory peer-checked:border-forest">GI Product</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="tags" value="Custom Giftable" checked class="peer visually-hidden" />
+                  <span class="inline-block rounded-full border border-stone bg-ivory px-3.5 py-1.5 text-xs font-semibold peer-checked:bg-brass peer-checked:text-white peer-checked:border-brass">Custom Giftable</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="space-y-1.5">
+              <label for="prod-sizes" class="block text-sm font-semibold text-ink">Available Sizes / Variants</label>
+              <input id="prod-sizes" name="sizes" type="text" placeholder="e.g., 12 Haat Standard, Fall & Pico Done, Heirloom Gift Box" class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm text-ink" />
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="prod-desc" class="block text-sm font-semibold text-ink">Craft Story &amp; Description <span class="text-terracotta">*</span></label>
+              <textarea id="prod-desc" name="description" rows="5" required placeholder="Describe the loom technique, natural materials, days spent crafting, and care instructions..." class="w-full rounded-xl border border-stone bg-ivory px-4 py-3 text-sm text-ink"></textarea>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Sticky Publish Panel -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+          <div class="rounded-3xl border border-stone bg-linen p-6 space-y-5">
+            <h2 class="font-display text-xl font-semibold text-ink border-b border-stone pb-3">Publishing Status</h2>
+            <label class="flex items-start gap-3 text-sm cursor-pointer">
+              <input type="checkbox" name="published" checked class="size-4 mt-0.5 rounded" />
+              <span>
+                <strong class="block text-ink">Publish Immediately</strong>
+                <span class="text-xs text-muted">Make this craft visible on DeshiCraft storefront and your shop page right away.</span>
+              </span>
+            </label>
+
+            <div class="space-y-2.5 pt-2">
+              <button type="submit" class="w-full h-12 rounded-xl bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors cursor-pointer shadow-md shadow-terracotta/20">
+                Publish Craft Listing
+              </button>
+              <a href="./manageList.html" class="w-full h-11 rounded-xl border border-stone bg-ivory text-ink font-semibold text-sm hover:border-terracotta flex items-center justify-center">
+                Cancel
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-forest/20 bg-forest-soft p-5 text-xs text-forest space-y-2 leading-relaxed">
+            <p class="font-bold flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg> Inventory Tip</p>
+            <p>If your handmade creation is a one-of-a-kind piece (Stock = 1), DeshiCraft automatically activates temporary cart reservation locks so no two buyers can double-order it.</p>
+          </div>
+        </aside>
+      </form>
+    </main>
+
+    <!-- NATIVE <dialog>: MODERN CMD+K QUICK CRAFT SEARCH -->
+    <dialog id="dc-quick-search" closedby="any" aria-labelledby="quick-search-title" class="w-[min(92vw,36rem)] rounded-3xl p-0 overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-stone bg-linen">
+        <h1 id="quick-search-title" class="visually-hidden">Quick Search Crafts</h1>
+        <search>
+          <form action="./products.html" method="GET" class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 text-terracotta shrink-0"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            <label for="cmd-search-input" class="visually-hidden">Search DeshiCraft</label>
+            <input
+              id="cmd-search-input"
+              name="q"
+              type="search"
+              autofocus
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="Search Jamdani, Nakshi Kantha, Terracotta, Shops..."
+              class="w-full py-2 text-base bg-transparent text-ink placeholder:text-muted/70 focus:outline-none"
+            />
+            <button type="submit" class="rounded-full bg-forest px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-ivory hover:bg-terracotta transition-colors cursor-pointer shrink-0">Search</button>
+            <button type="button" commandfor="dc-quick-search" command="close" aria-label="Close search" class="size-8 rounded-full border border-stone text-muted hover:text-ink flex items-center justify-center cursor-pointer shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+            </button>
+          </form>
+        </search>
+      </div>
+      <div class="p-5 bg-ivory space-y-4">
+        <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Popular Craft Searches</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="./products.html?category=jamdani" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhakai Jamdani</a>
+          <a href="./products.html?category=kantha" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Nakshi Kantha</a>
+          <a href="./products.html?category=pottery" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhamrai Pottery</a>
+          <a href="./products.html?category=bamboo" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Sylhet Bamboo</a>
+          <a href="./products.html?category=jute" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Golden Jute</a>
+          <a href="./shops.html" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-forest hover:border-forest transition-colors">Browse All Artisan Shops →</a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

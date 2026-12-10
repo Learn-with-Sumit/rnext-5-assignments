@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Checkout &amp; Payment — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+    <!-- Minimal Luxury Checkout Header -->
+    <div class="sticky top-0 z-40 px-3 sm:px-6 lg:px-8 pt-3 pb-2 pointer-events-none">
+      <header class="pointer-events-auto mx-auto max-w-7xl rounded-2xl dc-header-glass border border-stone/85 px-4 sm:px-6 h-[68px] flex items-center justify-between gap-4">
+        <a href="./index.html" class="flex items-center gap-3 group shrink-0">
+          <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+              <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#122B23" />
+              <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#122B23" />
+              <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#C4903A" opacity="0.9" />
+              <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#C4903A" opacity="0.9" />
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#A63D1E" />
+              <circle cx="22" cy="20.4" r="1.75" fill="#C4903A" />
+              <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#C4903A" />
+            </svg>
+          </span>
+          <span class="leading-none">
+            <span class="block font-display text-[1.7rem] font-semibold tracking-[-0.025em] text-ink">Deshi<span class="italic font-medium text-terracotta">Craft</span></span>
+            <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-muted mt-1">Bengal Craft Atelier</span>
+          </span>
+        </a>
+
+        <nav aria-label="Checkout progress" class="hidden md:flex items-center rounded-full bg-sand/80 border border-stone/70 px-4 py-1.5 gap-3 text-xs font-semibold">
+          <a href="./cart.html" class="text-forest hover:text-terracotta flex items-center gap-1.5 transition-colors"><span class="size-4 rounded-full bg-forest text-ivory flex items-center justify-center text-[9px]">✓</span> Cart</a>
+          <span class="w-5 h-px bg-stone"></span>
+          <span aria-current="step" class="text-terracotta font-bold flex items-center gap-1.5"><span class="size-4 rounded-full bg-terracotta text-ivory flex items-center justify-center text-[9px]">2</span> Checkout &amp; Payment</span>
+          <span class="w-5 h-px bg-stone"></span>
+          <span class="text-muted flex items-center gap-1.5"><span class="size-4 rounded-full border border-stone flex items-center justify-center text-[9px]">3</span> Receipt</span>
+        </nav>
+
+        <div class="inline-flex items-center gap-2 rounded-full bg-amber-100/90 border border-amber-300/80 px-3.5 py-1.5 text-xs font-semibold text-amber-950">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5 text-amber-700"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg>
+          <span>Stock locked: <strong class="font-mono tabular-nums">14:22</strong></span>
+        </div>
+      </header>
+    </div>
+
+    <main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <a href="./details.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-muted hover:text-terracotta mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg> Return to Craft Details
+          </a>
+          <h1 class="font-display text-4xl sm:text-5xl font-medium tracking-[-0.02em] text-ink">Checkout &amp; Payment</h1>
+          <p class="text-xs text-muted mt-1">Review items selected from your Cart (or Buy Now), choose delivery address &amp; date, and complete payment.</p>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- LEFT COLUMN: Checkout Items, Saved Address Selector, Delivery Date Picker -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- 1. Selected Checkout Items -->
+          <section class="rounded-3xl border border-stone bg-linen p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-stone pb-3.5">
+              <h2 class="font-display text-2xl font-medium text-ink">Items for Checkout (<span id="checkout-item-count">2</span>)</h2>
+              <button
+                type="button"
+                commandfor="edit-order-dialog" command="show-modal"
+                class="inline-flex items-center gap-1.5 rounded-full border border-stone bg-ivory px-3.5 py-1.5 text-xs font-semibold text-terracotta hover:border-terracotta transition-colors cursor-pointer"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M12 20h9" /><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" /><path d="m15 5 3 3" /></svg> Edit Order Items
+              </button>
+            </div>
+
+            <div id="checkout-items-list" class="divide-y divide-stone">
+              <div class="py-3.5 flex items-center gap-4">
+                <img src="../data/images/jamdani/jamdani-01.jpg" alt="Crimson Gold Dhakai Jamdani Saree" width="76" height="92" class="w-16 h-20 rounded-xl object-cover border border-stone shrink-0" />
+                <div class="flex-1 min-w-0">
+                  <p class="text-[11px] font-semibold text-terracotta">Sonargaon Weavers Guild</p>
+                  <h3 class="text-sm font-semibold text-ink truncate">Crimson Gold Dhakai Jamdani Saree</h3>
+                  <p class="text-xs text-muted mt-0.5">12 Haat Standard · Unit: ৳14,800 · Qty: <strong id="summary-qty-item-1" class="text-ink">1</strong></p>
+                </div>
+                <p id="summary-line-item-1" class="font-mono text-sm font-bold text-ink tabular-nums">৳14,800</p>
+              </div>
+
+              <div class="py-3.5 flex items-center gap-4">
+                <img src="../data/images/kantha/kantha-01.jpg" alt="Jamalpur Floral Crimson Nakshi Kantha Throw" width="76" height="92" class="w-16 h-20 rounded-xl object-cover border border-stone shrink-0" />
+                <div class="flex-1 min-w-0">
+                  <p class="text-[11px] font-semibold text-terracotta">Jamalpur Kantha Collective</p>
+                  <h3 class="text-sm font-semibold text-ink truncate">Jamalpur Floral Crimson Nakshi Kantha Throw</h3>
+                  <p class="text-xs text-muted mt-0.5">Medium (55×85 in) · Unit: ৳4,650 · Qty: <strong id="summary-qty-item-2" class="text-ink">1</strong></p>
+                </div>
+                <p id="summary-line-item-2" class="font-mono text-sm font-bold text-ink tabular-nums">৳4,650</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. Delivery & Billing Address Selector (Radio Cards + Add / Manage) -->
+          <section class="rounded-3xl border border-stone bg-linen p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone pb-3.5">
+              <div>
+                <h2 class="font-display text-2xl font-medium text-ink">Delivery &amp; Billing Address</h2>
+                <p class="text-xs text-muted mt-0.5">Select a saved address below or add a new delivery address.</p>
+              </div>
+              <button
+                type="button"
+                commandfor="add-address-dialog" command="show-modal"
+                class="inline-flex items-center gap-1.5 rounded-full bg-forest px-4 py-2 text-xs font-semibold text-ivory hover:bg-terracotta transition-colors cursor-pointer"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="M12 5v14" /></svg> Add New Address
+              </button>
+            </div>
+
+            <!-- Selectable Radio Saved Addresses -->
+            <fieldset class="space-y-3">
+              <legend class="visually-hidden">Choose delivery address</legend>
+              <div id="saved-addresses-list" class="grid sm:grid-cols-2 gap-3">
+                <!-- Saved Address 1 -->
+                <label class="relative block cursor-pointer">
+                  <input type="radio" name="selected_delivery_address" value="addr-home" checked class="peer visually-hidden" />
+                  <span class="block rounded-2xl border border-stone bg-ivory/75 p-4 peer-checked:border-terracotta peer-checked:bg-terracotta-soft/50 peer-checked:ring-1 peer-checked:ring-terracotta transition-all h-full">
+                    <span class="flex items-center justify-between gap-2 mb-2">
+                      <span class="inline-flex items-center gap-2">
+                        <span class="size-4 rounded-full border-2 border-terracotta flex items-center justify-center">
+                          <span class="size-2 rounded-full bg-terracotta"></span>
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-ink">Home</span>
+                        <span class="rounded-full bg-forest-soft px-2 py-0.5 text-[10px] font-bold text-forest">Default</span>
+                      </span>
+                      <button type="button" aria-label="Remove Home address" class="text-muted hover:text-red-700 p-1 rounded cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M3 6h18" /><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" /><line x1="10" x2="10" y1="11" y2="17" /><line x1="14" x2="14" y1="11" y2="17" /></svg>
+                      </button>
+                    </span>
+                    <span class="block text-sm font-semibold text-ink">Amina Rahman</span>
+                    <span class="block text-xs text-muted mt-1 leading-relaxed">House 24, Road 11, Block F, Banani, Dhaka 1213</span>
+                    <span class="block text-xs font-mono text-muted mt-1.5">+880 1712-448910</span>
+                  </span>
+                </label>
+
+                <!-- Saved Address 2 -->
+                <label class="relative block cursor-pointer">
+                  <input type="radio" name="selected_delivery_address" value="addr-office" class="peer visually-hidden" />
+                  <span class="block rounded-2xl border border-stone bg-ivory/75 p-4 peer-checked:border-terracotta peer-checked:bg-terracotta-soft/50 peer-checked:ring-1 peer-checked:ring-terracotta transition-all h-full">
+                    <span class="flex items-center justify-between gap-2 mb-2">
+                      <span class="inline-flex items-center gap-2">
+                        <span class="size-4 rounded-full border-2 border-stone flex items-center justify-center"></span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-ink">Office</span>
+                      </span>
+                      <button type="button" aria-label="Remove Office address" class="text-muted hover:text-red-700 p-1 rounded cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M3 6h18" /><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" /><line x1="10" x2="10" y1="11" y2="17" /><line x1="14" x2="14" y1="11" y2="17" /></svg>
+                      </button>
+                    </span>
+                    <span class="block text-sm font-semibold text-ink">Amina Rahman</span>
+                    <span class="block text-xs text-muted mt-1 leading-relaxed">Level 7, Navana Tower, Gulshan 2, Dhaka 1212</span>
+                    <span class="block text-xs font-mono text-muted mt-1.5">+880 1712-448910</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Same-as-Delivery Billing Toggle + Separate Billing Selector -->
+            <div class="pt-2 border-t border-stone space-y-3">
+              <label class="flex items-center gap-2.5 text-sm text-ink cursor-pointer">
+                <input id="same-as-delivery" type="checkbox" checked class="size-4 rounded" />
+                <span>Billing address is the same as the selected delivery address</span>
+              </label>
+
+              <div id="separate-billing-wrap" class="hidden rounded-2xl border border-stone bg-ivory p-4 space-y-3">
+                <div class="flex items-center justify-between">
+                  <p class="text-xs font-bold uppercase tracking-wider text-muted">Select Billing Address</p>
+                  <button type="button" commandfor="add-address-dialog" command="show-modal" class="text-xs font-semibold text-terracotta hover:underline cursor-pointer">+ Add Billing Address</button>
+                </div>
+                <label class="flex items-start gap-2.5 text-xs text-ink cursor-pointer">
+                  <input type="radio" name="selected_billing_address" value="bill-office" checked class="mt-0.5 size-4" />
+                  <span><strong>Office Billing:</strong> Level 7, Navana Tower, Gulshan 2, Dhaka 1212</span>
+                </label>
+                <label class="flex items-start gap-2.5 text-xs text-ink cursor-pointer">
+                  <input type="radio" name="selected_billing_address" value="bill-home" class="mt-0.5 size-4" />
+                  <span><strong>Home Billing:</strong> House 24, Road 11, Block F, Banani, Dhaka 1213</span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. Preferred Delivery & Gift Schedule Date Picker (Custom NPM Calendar Preview) -->
+          <section class="rounded-3xl border border-stone bg-linen p-6 space-y-5">
+            <div class="flex items-start justify-between gap-4 border-b border-stone pb-3.5">
+              <div>
+                <h2 class="font-display text-2xl font-medium text-ink">Preferred Delivery &amp; Gift Date</h2>
+                <p class="text-xs text-muted mt-0.5">Select when you want this handmade order delivered (use an NPM date picker library).</p>
+              </div>
+              <span class="rounded-full bg-brass-soft px-3 py-1 text-[11px] font-semibold text-ink shrink-0">Calendar Picker</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4 items-start">
+              <div class="space-y-2">
+                <label for="delivery-date-display" class="block text-xs font-bold uppercase tracking-wider text-muted">Scheduled Date <span class="text-terracotta">*</span></label>
+                <div class="relative">
+                  <input
+                    id="delivery-date-display"
+                    name="delivery_date"
+                    type="text"
+                    readonly
+                    value="December 14, 2026"
+                    class="w-full h-12 rounded-xl border border-terracotta/50 bg-ivory pl-11 pr-4 text-sm font-semibold text-ink cursor-pointer"
+                  />
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-terracotta absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="M8 14h.01" /><path d="M12 14h.01" /><path d="M16 14h.01" /><path d="M8 18h.01" /><path d="M12 18h.01" /><path d="M16 18h.01" /></svg>
+                </div>
+
+                <div class="pt-3 space-y-1.5">
+                  <label for="gift-note" class="block text-xs font-bold uppercase tracking-wider text-muted">Handwritten Gift Note (Optional)</label>
+                  <textarea
+                    id="gift-note"
+                    name="gift_note"
+                    rows="3"
+                    placeholder="Write a personal note to be printed on handmade cotton paper..."
+                    class="w-full rounded-xl border border-stone bg-ivory px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="rounded-2xl border border-stone bg-ivory p-4" aria-label="Delivery calendar selector">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="font-display text-base font-semibold text-ink">December 2026</span>
+                  <div class="flex gap-1">
+                    <button type="button" aria-label="Previous month" class="size-7 rounded-lg border border-stone bg-linen flex items-center justify-center text-muted hover:text-ink cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="m15 18-6-6 6-6" /></svg></button>
+                    <button type="button" aria-label="Next month" class="size-7 rounded-lg border border-stone bg-linen flex items-center justify-center text-muted hover:text-ink cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="m9 18 6-6-6-6" /></svg></button>
+                  </div>
+                </div>
+                <div class="grid grid-cols-7 gap-1 text-center text-[10px] font-bold uppercase text-muted mb-2">
+                  <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                </div>
+                <div id="dc-calendar-days" class="grid grid-cols-7 gap-1 text-center text-xs font-mono">
+                  <span class="py-1.5 text-muted/35">29</span><span class="py-1.5 text-muted/35">30</span>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">1</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">2</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">3</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">4</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">5</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">6</button>
+                  <button type="button" disabled class="py-1.5 rounded-lg text-muted/40">7</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">10</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">11</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">12</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">13</button>
+                  <button type="button" class="py-1.5 rounded-lg bg-terracotta text-ivory font-bold cursor-pointer">14</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">15</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">16</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">17</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">18</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">19</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">20</button>
+                  <button type="button" class="py-1.5 rounded-lg hover:bg-sand text-ink cursor-pointer">21</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- RIGHT COLUMN: Price Summary + Simulated Payment Form -->
+        <aside class="lg:col-span-5 lg:sticky lg:top-24 space-y-6">
+          <form action="./success.html" method="POST" class="rounded-3xl border border-stone bg-linen p-6 sm:p-7 shadow-lg shadow-ink/5 space-y-6">
+            <h2 class="font-display text-2xl sm:text-[1.75rem] font-medium tracking-[-0.015em] text-ink border-b border-stone pb-4">Order Summary &amp; Payment</h2>
+
+            <dl class="space-y-3 text-sm">
+              <div class="flex justify-between">
+                <dt class="text-muted">Craft Subtotal</dt>
+                <dd id="checkout-subtotal" class="font-mono font-semibold text-ink tabular-nums">৳19,450</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-muted">Insured Craft Delivery Fee</dt>
+                <dd class="font-mono font-semibold text-ink tabular-nums">৳120</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-muted">Artisan Gift Wrapping &amp; Service Fee</dt>
+                <dd class="font-mono font-semibold text-ink tabular-nums">৳180</dd>
+              </div>
+              <div class="pt-3 border-t border-stone flex justify-between items-baseline">
+                <dt class="font-display text-xl font-medium text-ink">Total Payable</dt>
+                <dd id="checkout-total" class="font-mono text-2xl font-bold text-terracotta tabular-nums">৳19,750</dd>
+              </div>
+            </dl>
+
+            <fieldset class="space-y-4 pt-4 border-t border-stone">
+              <legend class="text-xs font-bold uppercase tracking-[0.16em] text-muted mb-2">Simulated Card Payment</legend>
+
+              <div class="space-y-1.5">
+                <label for="card-holder" class="block text-xs font-semibold text-ink">Cardholder Name <span class="text-terracotta">*</span></label>
+                <input id="card-holder" name="cc_name" type="text" autocomplete="cc-name" required placeholder="Amina Rahman" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm text-ink" />
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="card-number" class="block text-xs font-semibold text-ink">Card Number <span class="text-terracotta">*</span></label>
+                <input id="card-number" name="cc_number" type="text" inputmode="numeric" autocomplete="cc-number" required placeholder="4242 4242 4242 4242" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm font-mono text-ink" />
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div class="space-y-1.5">
+                  <label for="card-exp" class="block text-xs font-semibold text-ink">Expiry (MM/YY) <span class="text-terracotta">*</span></label>
+                  <input id="card-exp" name="cc_exp" type="text" inputmode="numeric" autocomplete="cc-exp" required placeholder="09/28" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm font-mono text-ink" />
+                </div>
+                <div class="space-y-1.5">
+                  <label for="card-csc" class="block text-xs font-semibold text-ink">CVC <span class="text-terracotta">*</span></label>
+                  <input id="card-csc" name="cc_csc" type="text" inputmode="numeric" autocomplete="cc-csc" required maxlength="4" placeholder="123" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm font-mono text-ink" />
+                </div>
+              </div>
+            </fieldset>
+
+            <button
+              id="place-order-btn"
+              type="submit"
+              class="w-full h-13 rounded-xl bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors inline-flex items-center justify-center gap-2 shadow-md shadow-terracotta/20 cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+              <span>Pay ৳19,750 &amp; Place Order</span>
+            </button>
+
+            <p class="text-[11px] text-center text-muted leading-relaxed">
+              A PDF invoice will be available immediately on the confirmation page and emailed to your account.
+            </p>
+          </form>
+        </aside>
+      </div>
+    </main>
+
+    <!-- NATIVE <dialog> 1: MULTI-ITEM EDIT ORDER QUANTITIES MODAL -->
+    <dialog id="edit-order-dialog" closedby="any" aria-labelledby="edit-order-title" class="w-[min(94vw,38rem)] rounded-3xl p-6 sm:p-7">
+      <div class="flex items-start justify-between gap-4 mb-5">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-terracotta">Adjust Checkout Items</p>
+          <h1 id="edit-order-title" class="font-display text-2xl sm:text-3xl font-medium tracking-[-0.015em] text-ink mt-0.5">Edit Order Quantities</h1>
+        </div>
+        <button type="button" commandfor="edit-order-dialog" command="close" aria-label="Close" class="size-9 rounded-full border border-stone bg-ivory flex items-center justify-center cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+        </button>
+      </div>
+
+      <form id="edit-order-form" method="dialog" class="space-y-4">
+        <div class="divide-y divide-stone border-y border-stone">
+          <!-- Item 1 Row -->
+          <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <img src="../data/images/jamdani/jamdani-01.jpg" alt="Crimson Gold Dhakai Jamdani Saree" width="52" height="62" class="w-12 h-15 rounded-xl object-cover border border-stone shrink-0" />
+              <div class="min-w-0">
+                <p class="text-sm font-semibold text-ink truncate">Crimson Gold Dhakai Jamdani Saree</p>
+                <p class="text-xs text-muted">৳14,800 each · <span class="text-amber-800 font-semibold">Max stock: 1</span></p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+              <div class="inline-flex items-center rounded-xl border border-stone bg-ivory h-9">
+                <button type="button" aria-label="Decrease Jamdani quantity" class="w-8 h-full flex items-center justify-center text-muted hover:text-ink cursor-pointer">−</button>
+                <input id="modal-qty-item-1" type="number" min="1" max="1" value="1" readonly class="w-9 text-center font-mono text-xs font-bold bg-transparent focus:outline-none" />
+                <button type="button" aria-label="Increase Jamdani quantity" class="w-8 h-full flex items-center justify-center text-muted hover:text-ink cursor-pointer">+</button>
+              </div>
+              <span class="font-mono text-sm font-bold text-ink w-20 text-right tabular-nums">৳14,800</span>
+            </div>
+          </div>
+
+          <!-- Item 2 Row -->
+          <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <img src="../data/images/kantha/kantha-01.jpg" alt="Jamalpur Floral Crimson Nakshi Kantha Throw" width="52" height="62" class="w-12 h-15 rounded-xl object-cover border border-stone shrink-0" />
+              <div class="min-w-0">
+                <p class="text-sm font-semibold text-ink truncate">Jamalpur Floral Crimson Nakshi Kantha Throw</p>
+                <p class="text-xs text-muted">৳4,650 each · <span class="text-emerald-800 font-semibold">Max stock: 6</span></p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+              <div class="inline-flex items-center rounded-xl border border-stone bg-ivory h-9">
+                <button type="button" aria-label="Decrease Kantha quantity" class="w-8 h-full flex items-center justify-center text-muted hover:text-ink cursor-pointer">−</button>
+                <input id="modal-qty-item-2" type="number" min="1" max="6" value="1" readonly autofocus class="w-9 text-center font-mono text-xs font-bold bg-transparent focus:outline-none" />
+                <button type="button" aria-label="Increase Kantha quantity" class="w-8 h-full flex items-center justify-center text-muted hover:text-ink cursor-pointer">+</button>
+              </div>
+              <span class="font-mono text-sm font-bold text-ink w-20 text-right tabular-nums">৳4,650</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between rounded-2xl bg-ivory border border-stone px-4 py-3 text-sm">
+          <span class="font-medium text-muted">Updated Craft Subtotal</span>
+          <span id="modal-live-subtotal" class="font-mono text-lg font-bold text-terracotta tabular-nums">৳19,450</span>
+        </div>
+
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" commandfor="edit-order-dialog" command="close" class="rounded-xl border border-stone px-4 py-2.5 text-sm font-semibold text-muted cursor-pointer">Cancel</button>
+          <button type="submit" value="save" class="rounded-xl bg-forest px-5 py-2.5 text-sm font-semibold text-ivory hover:bg-terracotta transition-colors cursor-pointer">Save &amp; Recalculate</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- NATIVE <dialog> 2: ADD NEW DELIVERY / BILLING ADDRESS MODAL -->
+    <dialog id="add-address-dialog" closedby="any" aria-labelledby="add-addr-title" class="w-[min(94vw,32rem)] rounded-3xl p-6 sm:p-7">
+      <div class="flex items-start justify-between gap-4 mb-5">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-terracotta">Address Book</p>
+          <h1 id="add-addr-title" class="font-display text-2xl sm:text-3xl font-medium tracking-[-0.015em] text-ink mt-0.5">Add Delivery / Billing Address</h1>
+        </div>
+        <button type="button" commandfor="add-address-dialog" command="close" aria-label="Close" class="size-9 rounded-full border border-stone bg-ivory flex items-center justify-center cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+        </button>
+      </div>
+
+      <form id="add-address-form" method="dialog" class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div class="space-y-1">
+            <label for="new-addr-label" class="block text-xs font-semibold text-ink">Address Label <span class="text-terracotta">*</span></label>
+            <input id="new-addr-label" type="text" required autofocus placeholder="e.g., Parents' Home, Gift Address" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm text-ink" />
+          </div>
+          <div class="space-y-1">
+            <label for="new-addr-phone" class="block text-xs font-semibold text-ink">Phone Number <span class="text-terracotta">*</span></label>
+            <input id="new-addr-phone" type="tel" autocomplete="tel" required placeholder="+880 17XX-XXXXXX" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm font-mono text-ink" />
+          </div>
+        </div>
+
+        <div class="space-y-1">
+          <label for="new-addr-name" class="block text-xs font-semibold text-ink">Recipient Full Name <span class="text-terracotta">*</span></label>
+          <input id="new-addr-name" type="text" autocomplete="name" required placeholder="e.g., Tanvir Hossain" class="w-full h-11 rounded-xl border border-stone bg-ivory px-3.5 text-sm text-ink" />
+        </div>
+
+        <div class="space-y-1">
+          <label for="new-addr-street" class="block text-xs font-semibold text-ink">Full Street Address, Area &amp; District <span class="text-terracotta">*</span></label>
+          <textarea id="new-addr-street" rows="3" autocomplete="street-address" required placeholder="House, Road, Block, Thana, District, Postal Code..." class="w-full rounded-xl border border-stone bg-ivory px-3.5 py-2.5 text-sm text-ink"></textarea>
+        </div>
+
+        <div class="flex justify-end gap-3 pt-2 border-t border-stone">
+          <button type="button" commandfor="add-address-dialog" command="close" class="rounded-xl border border-stone px-4 py-2.5 text-sm font-semibold text-muted cursor-pointer">Cancel</button>
+          <button type="submit" value="add" class="rounded-xl bg-terracotta px-5 py-2.5 text-sm font-semibold text-ivory hover:bg-terracotta-dark transition-colors cursor-pointer">Save Address</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

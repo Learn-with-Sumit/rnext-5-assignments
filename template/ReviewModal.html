@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Write a Review Modal — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-[#1A2420]/70 bg-jamdani-dark flex items-center justify-center p-4 antialiased">
+    <!-- Standalone Modal Preview for ReviewModal.html -->
+    <main class="w-full max-w-lg rounded-3xl border border-stone bg-linen shadow-2xl overflow-hidden">
+      <div class="bg-sand/60 border-b border-stone px-6 py-5 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <img src="../data/images/jamdani/jamdani-01.jpg" alt="Crimson Gold Dhakai Jamdani Saree" width="52" height="52" class="size-13 rounded-xl object-cover border border-stone" />
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-terracotta">Write a Verified Review</p>
+            <h1 class="font-display text-lg font-semibold text-ink">Crimson Gold Dhakai Jamdani Saree</h1>
+          </div>
+        </div>
+        <a href="./details.html" aria-label="Close review modal" class="size-9 rounded-full border border-stone bg-linen text-muted hover:text-ink flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+        </a>
+      </div>
+
+      <form action="./details.html" method="POST" class="p-6 sm:p-7 space-y-6">
+        <div class="rounded-2xl border border-stone bg-ivory p-5 text-center space-y-2">
+          <p class="text-xs font-bold uppercase tracking-[0.16em] text-muted">Overall Craft Rating</p>
+          <input type="hidden" name="rating" value="5" />
+          <div class="flex items-center justify-center gap-2 pt-1">
+            <button type="button" aria-label="Rate 1 star" class="p-1 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-8 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+            <button type="button" aria-label="Rate 2 stars" class="p-1 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-8 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+            <button type="button" aria-label="Rate 3 stars" class="p-1 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-8 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+            <button type="button" aria-label="Rate 4 stars" class="p-1 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-8 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+            <button type="button" aria-label="Rate 5 stars" class="p-1 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-8 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg></button>
+          </div>
+          <p class="text-xs font-semibold text-forest">5 / 5 — Museum-grade craftsmanship</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="standalone-review-title" class="block text-sm font-semibold text-ink">Review Headline</label>
+          <input
+            id="standalone-review-title"
+            name="headline"
+            type="text"
+            placeholder="e.g., Exquisite weave and thoughtful gift packaging"
+            class="w-full rounded-xl border border-stone bg-ivory px-4 py-3 text-sm text-ink placeholder:text-muted/70"
+          />
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="standalone-review-body" class="block text-sm font-semibold text-ink">Your Experience <span aria-hidden="true" class="text-terracotta">*</span></label>
+          <textarea
+            id="standalone-review-body"
+            name="comment"
+            rows="4"
+            required
+            placeholder="Tell fellow craft lovers about the texture, authenticity, delivery experience, and artisan attention to detail..."
+            class="w-full rounded-xl border border-stone bg-ivory px-4 py-3 text-sm text-ink placeholder:text-muted/70"
+          ></textarea>
+          <p class="text-xs text-muted">One verified review per customer per item. You can edit or delete it anytime.</p>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2 border-t border-stone">
+          <a href="./details.html" class="rounded-xl border border-stone bg-ivory px-5 py-2.5 text-sm font-semibold text-muted hover:text-ink">Cancel</a>
+          <button type="submit" class="rounded-xl bg-terracotta px-6 py-2.5 text-sm font-semibold text-ivory hover:bg-terracotta-dark transition-colors cursor-pointer">Submit Review</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

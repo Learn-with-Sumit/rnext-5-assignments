@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Sign In — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-ivory bg-jamdani-weave flex items-center justify-center p-4 sm:p-6 antialiased">
+    <!-- Modal-Ready & Full-Page Split Auth Card (Designed for Parallel & Intercepting Routes) -->
+    <main class="w-full max-w-4xl rounded-[2rem] border border-stone bg-linen shadow-2xl shadow-ink/10 overflow-hidden grid md:grid-cols-12">
+      <!-- Left Visual Heritage Panel -->
+      <aside class="hidden md:flex md:col-span-5 relative bg-forest text-ivory flex-col justify-between p-8 overflow-hidden">
+        <img
+          src="../data/images/jamdani/jamdani-01.jpg"
+          alt="Handwoven Dhakai Jamdani texture"
+          fetchpriority="high"
+          width="500"
+          height="700"
+          class="absolute inset-0 w-full h-full object-cover opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-forest via-forest/75 to-forest/40"></div>
+
+        <a href="./index.html" class="relative z-10 inline-flex items-center gap-3 group">
+          <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+              <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#FAF8F4" />
+              <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#FAF8F4" />
+              <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#D7A855" opacity="0.92" />
+              <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#D7A855" opacity="0.92" />
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#E06D47" />
+              <circle cx="22" cy="20.4" r="1.75" fill="#FAF8F4" />
+              <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#D7A855" />
+            </svg>
+          </span>
+          <span class="leading-none">
+            <span class="block font-display text-[1.6rem] font-semibold tracking-[-0.02em] text-ivory">Deshi<span class="italic font-medium text-brass">Craft</span></span>
+            <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-ivory/70 mt-1">Bengal Craft Atelier</span>
+          </span>
+        </a>
+
+        <div class="relative z-10 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass">Welcome Back</p>
+          <h2 class="font-display text-4xl font-medium tracking-[-0.02em] leading-tight">
+            Where Bengal's Master Craft Meets Modern Homes.
+          </h2>
+          <p class="text-xs text-ivory/80 leading-relaxed">
+            Sign in to access your craft bag, saved wishlist, PDF invoices, or manage your artisan storefront.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Sign In Form -->
+      <section class="md:col-span-7 p-6 sm:p-10 flex flex-col justify-center">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <h1 class="font-display text-4xl font-medium tracking-[-0.02em] text-ink">Sign In</h1>
+            <p class="text-sm text-muted mt-1">Continue your DeshiCraft journey</p>
+          </div>
+          <a href="./index.html" aria-label="Close and return home" class="size-9 rounded-full border border-stone bg-ivory text-muted hover:text-ink flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </a>
+        </div>
+
+        <!-- Google Social Login -->
+        <button
+          type="button"
+          class="w-full h-12 rounded-xl border border-stone bg-ivory hover:bg-sand transition-colors flex items-center justify-center gap-3 text-sm font-semibold text-ink cursor-pointer"
+        >
+          <svg class="size-5" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.44a5.5 5.5 0 0 1-2.39 3.61v3h3.87c2.26-2.08 3.57-5.15 3.57-8.64Z" />
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.94H1.28v3.1A12 12 0 0 0 12 24Z" />
+            <path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.28a12 12 0 0 0 0 10.8l4-3.1Z" />
+            <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.6l4 3.1c.95-2.83 3.6-4.95 6.72-4.95Z" />
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <div class="relative my-6 text-center">
+          <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-stone"></div></div>
+          <span class="relative bg-linen px-3 text-xs font-medium uppercase tracking-wider text-muted">or sign in with email</span>
+        </div>
+
+        <form action="./index.html" method="POST" class="space-y-4">
+          <div class="space-y-1.5">
+            <label for="login-email" class="block text-sm font-semibold text-ink">Email Address <span aria-hidden="true" class="text-terracotta">*</span></label>
+            <input
+              id="login-email"
+              name="email"
+              type="email"
+              autocomplete="username"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              required
+              placeholder="amina@example.com"
+              class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm text-ink placeholder:text-muted/70"
+            />
+          </div>
+
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <label for="login-password" class="block text-sm font-semibold text-ink">Password <span aria-hidden="true" class="text-terracotta">*</span></label>
+              <a href="./forget-password.html" class="text-xs font-semibold text-terracotta hover:underline">Forgot password?</a>
+            </div>
+            <div class="relative">
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+                minlength="6"
+                placeholder="Enter your password"
+                class="w-full h-12 rounded-xl border border-stone bg-ivory pl-4 pr-12 text-sm text-ink placeholder:text-muted/70"
+              />
+              <button
+                type="button"
+                aria-pressed="false"
+                aria-label="Show password"
+                class="absolute inset-y-0 right-0 px-3.5 text-muted hover:text-ink flex items-center cursor-pointer"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-1">
+            <label class="flex items-center gap-2 text-xs text-muted cursor-pointer">
+              <input type="checkbox" name="remember" class="size-4 rounded" />
+              <span>Keep me signed in</span>
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full h-12 rounded-xl bg-forest text-ivory font-semibold text-sm hover:bg-terracotta transition-colors cursor-pointer shadow-sm mt-2"
+          >
+            Sign In to DeshiCraft
+          </button>
+        </form>
+
+        <p class="mt-6 text-center text-sm text-muted">
+          New to DeshiCraft?
+          <a href="./register.html" class="font-semibold text-terracotta hover:underline ml-1">Create an account</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

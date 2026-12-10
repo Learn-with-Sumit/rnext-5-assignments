@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Create Account — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-ivory bg-jamdani-weave flex items-center justify-center p-4 sm:p-6 antialiased">
+    <main class="w-full max-w-4xl rounded-[2rem] border border-stone bg-linen shadow-2xl shadow-ink/10 overflow-hidden grid md:grid-cols-12">
+      <!-- Left Heritage Panel -->
+      <aside class="hidden md:flex md:col-span-5 relative bg-forest text-ivory flex-col justify-between p-8 overflow-hidden">
+        <img
+          src="./assets/images/artisan-studio.jpg"
+          alt="Bangladeshi craftswoman embroidering Nakshi Kantha"
+          fetchpriority="high"
+          width="500"
+          height="700"
+          class="absolute inset-0 w-full h-full object-cover opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-forest via-forest/75 to-forest/40"></div>
+
+        <a href="./index.html" class="relative z-10 inline-flex items-center gap-3 group">
+          <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+              <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#FAF8F4" />
+              <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#FAF8F4" />
+              <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#D7A855" opacity="0.92" />
+              <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#D7A855" opacity="0.92" />
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#E06D47" />
+              <circle cx="22" cy="20.4" r="1.75" fill="#FAF8F4" />
+              <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#D7A855" />
+            </svg>
+          </span>
+          <span class="leading-none">
+            <span class="block font-display text-[1.6rem] font-semibold tracking-[-0.02em] text-ivory">Deshi<span class="italic font-medium text-brass">Craft</span></span>
+            <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-ivory/70 mt-1">Bengal Craft Atelier</span>
+          </span>
+        </a>
+
+        <div class="relative z-10 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass">Join the Guild</p>
+          <h2 class="font-display text-4xl font-medium tracking-[-0.02em] leading-tight">
+            Collect Authentic Crafts or Open Your Artisan Studio.
+          </h2>
+          <p class="text-xs text-ivory/80 leading-relaxed">
+            Shop Owners are guided straight to their Shop Profile setup right after registration.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Registration Form -->
+      <section class="md:col-span-7 p-6 sm:p-10">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <h1 class="font-display text-4xl font-medium tracking-[-0.02em] text-ink">Create Account</h1>
+            <p class="text-sm text-muted mt-1">Choose your role and join DeshiCraft</p>
+          </div>
+          <a href="./index.html" aria-label="Close" class="size-9 rounded-full border border-stone bg-ivory text-muted hover:text-ink flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="w-full h-12 rounded-xl border border-stone bg-ivory hover:bg-sand transition-colors flex items-center justify-center gap-3 text-sm font-semibold text-ink cursor-pointer"
+        >
+          <svg class="size-5" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.44a5.5 5.5 0 0 1-2.39 3.61v3h3.87c2.26-2.08 3.57-5.15 3.57-8.64Z" />
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.94H1.28v3.1A12 12 0 0 0 12 24Z" />
+            <path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.28a12 12 0 0 0 0 10.8l4-3.1Z" />
+            <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.6l4 3.1c.95-2.83 3.6-4.95 6.72-4.95Z" />
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <div class="relative my-5 text-center">
+          <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-stone"></div></div>
+          <span class="relative bg-linen px-3 text-xs font-medium uppercase tracking-wider text-muted">or register with email</span>
+        </div>
+
+        <form action="./profile.html" method="POST" class="space-y-4">
+          <!-- Role Selector Cards (RBAC: Customer vs Artisan / Shop Owner) -->
+          <fieldset>
+            <legend class="text-xs font-bold uppercase tracking-[0.16em] text-muted mb-2.5">I want to join as</legend>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="role" value="customer" checked class="peer visually-hidden" />
+                <span class="flex flex-col gap-1 rounded-2xl border border-stone bg-ivory p-3.5 peer-checked:border-terracotta peer-checked:bg-terracotta-soft transition-colors">
+                  <span class="flex items-center gap-2 text-sm font-bold text-ink">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-terracotta"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg> Customer
+                  </span>
+                  <span class="text-[11px] text-muted">Discover &amp; buy authentic crafts</span>
+                </span>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="role" value="artisan" class="peer visually-hidden" />
+                <span class="flex flex-col gap-1 rounded-2xl border border-stone bg-ivory p-3.5 peer-checked:border-forest peer-checked:bg-forest-soft transition-colors">
+                  <span class="flex items-center gap-2 text-sm font-bold text-ink">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-forest"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" /><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" /><path d="M2 7h20" /><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" /></svg> Artisan / Shop
+                  </span>
+                  <span class="text-[11px] text-muted">Sell handmade crafts &amp; manage orders</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="space-y-1.5">
+            <label for="reg-name" class="block text-sm font-semibold text-ink">Full Name <span aria-hidden="true" class="text-terracotta">*</span></label>
+            <input
+              id="reg-name"
+              name="full_name"
+              type="text"
+              autocomplete="name"
+              required
+              placeholder="e.g., Amina Rahman"
+              class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm text-ink placeholder:text-muted/70"
+            />
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="reg-email" class="block text-sm font-semibold text-ink">Email Address <span aria-hidden="true" class="text-terracotta">*</span></label>
+            <input
+              id="reg-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              required
+              placeholder="amina@example.com"
+              class="w-full h-12 rounded-xl border border-stone bg-ivory px-4 text-sm text-ink placeholder:text-muted/70"
+            />
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="reg-password" class="block text-sm font-semibold text-ink">Password <span aria-hidden="true" class="text-terracotta">*</span></label>
+            <div class="relative">
+              <input
+                id="reg-password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+                minlength="8"
+                aria-describedby="reg-pass-hint"
+                required
+                placeholder="Create a strong password"
+                class="w-full h-12 rounded-xl border border-stone bg-ivory pl-4 pr-12 text-sm text-ink placeholder:text-muted/70"
+              />
+              <button
+                type="button"
+                aria-pressed="false"
+                aria-label="Show password"
+                class="absolute inset-y-0 right-0 px-3.5 text-muted hover:text-ink flex items-center cursor-pointer"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg>
+              </button>
+            </div>
+            <p id="reg-pass-hint" class="text-xs text-muted">Minimum 8 characters with letters and numbers.</p>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full h-12 rounded-xl bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors cursor-pointer shadow-sm mt-1"
+          >
+            Create DeshiCraft Account
+          </button>
+        </form>
+
+        <p class="mt-5 text-center text-sm text-muted">
+          Already have an account?
+          <a href="./login.html" class="font-semibold text-forest hover:text-terracotta hover:underline ml-1">Sign In</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

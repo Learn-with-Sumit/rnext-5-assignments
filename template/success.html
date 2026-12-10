@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Order Confirmed — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-ivory bg-jamdani-weave text-ink antialiased py-10 px-4 sm:px-6">
+    <main class="mx-auto max-w-3xl space-y-6">
+      <!-- Modern Floating Top Bar -->
+      <header class="rounded-2xl dc-header-glass border border-stone/85 px-5 py-3 flex items-center justify-between gap-4">
+        <a href="./index.html" class="flex items-center gap-3 group shrink-0">
+            <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+                <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#122B23" />
+                <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#122B23" />
+                <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#A63D1E" />
+                <circle cx="22" cy="20.4" r="1.75" fill="#C4903A" />
+                <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#C4903A" />
+              </svg>
+            </span>
+            <span class="leading-none">
+              <span class="block font-display text-[1.7rem] font-semibold tracking-[-0.025em] text-ink">Deshi<span class="italic font-medium text-terracotta">Craft</span></span>
+              <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-muted mt-1">Bengal Craft Atelier</span>
+            </span>
+          </a>
+        <a href="./products.html" class="inline-flex items-center gap-1.5 rounded-full bg-sand hover:bg-forest hover:text-ivory px-4 py-2 text-xs font-bold text-ink transition-colors">
+          Continue Exploring <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+        </a>
+      </header>
+
+      <!-- Confirmation Receipt Card -->
+      <section class="rounded-[2rem] border border-stone bg-linen shadow-2xl shadow-ink/8 overflow-hidden">
+        <!-- Celebration Header -->
+        <div class="bg-forest text-ivory bg-jamdani-dark px-6 sm:px-10 py-10 text-center space-y-4">
+          <div class="mx-auto size-16 rounded-2xl bg-ivory/15 border border-brass/50 flex items-center justify-center text-brass shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-9"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
+          </div>
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Order Confirmed</p>
+          <h1 class="font-display text-4xl sm:text-5xl font-medium tracking-[-0.02em]">Thank You for Supporting Bengal Artisans!</h1>
+          <p class="text-sm text-ivory/80 max-w-lg mx-auto leading-relaxed">
+            Your handcrafted order <strong class="font-mono text-ivory">#DC-2026-8419</strong> is confirmed. A copy of your official PDF invoice has been emailed to <strong class="text-ivory">amina@example.com</strong>.
+          </p>
+        </div>
+
+        <!-- Order Details Body -->
+        <div class="p-6 sm:p-10 space-y-8">
+          <!-- Meta Grid -->
+          <div class="grid sm:grid-cols-3 gap-4 rounded-2xl border border-stone bg-ivory p-5 text-sm">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Order ID</p>
+              <p class="font-mono font-bold text-ink mt-1">#DC-2026-8419</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Scheduled Delivery</p>
+              <p class="font-semibold text-terracotta mt-1">December 14, 2026</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Payment Method</p>
+              <p class="font-semibold text-ink mt-1">Visa •••• 4242 (Paid)</p>
+            </div>
+          </div>
+
+          <!-- Purchased Items -->
+          <div class="space-y-3">
+            <h2 class="font-display text-xl font-semibold text-ink">Order Details</h2>
+            <div class="divide-y divide-stone border-y border-stone">
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <img src="../data/images/jamdani/jamdani-01.jpg" alt="Crimson Gold Dhakai Jamdani Saree" width="56" height="68" class="w-14 h-17 rounded-xl object-cover border border-stone" />
+                  <div>
+                    <p class="font-display text-base font-semibold text-ink">Crimson Gold Dhakai Jamdani Saree</p>
+                    <p class="text-xs text-muted">Sonargaon Weavers Guild · Qty 1</p>
+                  </div>
+                </div>
+                <p class="font-mono text-sm font-bold text-ink tabular-nums">৳14,800</p>
+              </div>
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <img src="../data/images/kantha/kantha-01.jpg" alt="Jamalpur Floral Crimson Nakshi Kantha Throw" width="56" height="68" class="w-14 h-17 rounded-xl object-cover border border-stone" />
+                  <div>
+                    <p class="font-display text-base font-semibold text-ink">Jamalpur Floral Crimson Nakshi Kantha Throw</p>
+                    <p class="text-xs text-muted">Jamalpur Kantha Collective · Qty 1</p>
+                  </div>
+                </div>
+                <p class="font-mono text-sm font-bold text-ink tabular-nums">৳4,650</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping & Payment Summary -->
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="rounded-2xl border border-stone bg-ivory/70 p-4 text-sm space-y-1">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Shipping &amp; Billing Address</p>
+              <p class="font-semibold text-ink">Amina Rahman</p>
+              <p class="text-muted text-xs leading-relaxed">House 24, Road 11, Block F, Banani, Dhaka 1213, Bangladesh</p>
+              <p class="text-muted text-xs font-mono">+880 1712-448910</p>
+            </div>
+
+            <dl class="rounded-2xl border border-stone bg-ivory/70 p-4 text-sm space-y-2">
+              <div class="flex justify-between"><dt class="text-muted">Subtotal</dt><dd class="font-mono font-semibold">৳19,450</dd></div>
+              <div class="flex justify-between"><dt class="text-muted">Delivery Fee</dt><dd class="font-mono font-semibold">৳120</dd></div>
+              <div class="flex justify-between"><dt class="text-muted">Gift Wrap &amp; Service</dt><dd class="font-mono font-semibold">৳180</dd></div>
+              <div class="pt-2 border-t border-stone flex justify-between font-bold text-base">
+                <dt class="font-display text-ink">Total Paid</dt>
+                <dd class="font-mono text-terracotta">৳19,750</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Action Buttons: Download PDF Invoice + View All Orders -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button
+              type="button"
+              class="flex-1 h-12 rounded-xl bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors inline-flex items-center justify-center gap-2 shadow-md shadow-terracotta/20 cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M12 18v-6" /><path d="m9 15 3 3 3-3" /></svg> Download Invoice (PDF)
+            </button>
+            <a
+              href="./bookings.html"
+              class="flex-1 h-12 rounded-xl border border-forest bg-forest text-ivory font-semibold text-sm hover:bg-forest/90 transition-colors inline-flex items-center justify-center gap-2"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" /><path d="m7.5 4.27 9 5.15" /></svg> View All Orders
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

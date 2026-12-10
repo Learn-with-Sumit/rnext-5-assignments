@@ -1,0 +1,298 @@
+/* DeshiCraft — Contemporary Bengal Heritage Editorial Design System v2
+   Typography: Cormorant Garamond (Display) + Manrope (UI/Body) + Noto Serif Bengali & Hind Siliguri + JetBrains Mono */
+
+:root {
+  color-scheme: light;
+  --dc-ivory: #FAF8F4;
+  --dc-linen: #FFFFFF;
+  --dc-sand: #F3EDE4;
+  --dc-stone: #E8E0D5;
+  --dc-terracotta: #A63D1E;
+  --dc-terracotta-dark: #842D14;
+  --dc-forest: #122B23;
+  --dc-brass: #B88636;
+  --dc-ink: #171412;
+  --dc-muted: #6B6258;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--dc-ivory);
+  color: var(--dc-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: "Manrope", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  background-color: var(--dc-ivory);
+  color: var(--dc-ink);
+  overflow-x: clip;
+  letter-spacing: -0.008em;
+}
+
+/* Sculpted Editorial Display Typography */
+.font-display {
+  font-family: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+/* Ultra-delicate Bengal Jamdani Lattice Pattern */
+.bg-jamdani-weave {
+  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23A63D1E' stroke-opacity='0.055' stroke-width='0.85'%3E%3Cpath d='M28 4 L52 28 L28 52 L4 28 Z'/%3E%3Cpath d='M28 16 L40 28 L28 40 L16 28 Z'/%3E%3Ccircle cx='28' cy='28' r='1.5' fill='%23B88636' fill-opacity='0.18' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-jamdani-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23FAF8F4' stroke-opacity='0.06' stroke-width='0.85'%3E%3Cpath d='M28 4 L52 28 L28 52 L4 28 Z'/%3E%3Cpath d='M28 16 L40 28 L28 40 L16 28 Z'/%3E%3Ccircle cx='28' cy='28' r='1.5' fill='%23B88636' fill-opacity='0.3' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Fine Nakshi Running-Stitch Accent Rule */
+.nakshi-stitch {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(166, 61, 30, 0.35) 0 8px,
+    transparent 8px 15px,
+    rgba(184, 134, 54, 0.45) 15px 19px,
+    transparent 19px 26px
+  );
+  height: 1px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High-contrast accessible focus ring */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--dc-terracotta);
+  outline-offset: 2px;
+}
+
+/* Non-intrusive form validation styling (Modern Web Guidance) */
+:where(input, select, textarea):user-invalid {
+  border-color: #B91C1C;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.1);
+}
+
+/* Native <dialog> top-layer modal best practices (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  border: 1px solid var(--dc-stone);
+  background-color: var(--dc-linen);
+  color: var(--dc-ink);
+  box-shadow: 0 32px 72px -18px rgba(23, 20, 18, 0.28);
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(18, 43, 35, 0.52);
+  backdrop-filter: blur(8px);
+}
+
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* Gallery-grade subtle lift & smooth image zoom */
+.craft-card {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 420ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 300ms ease;
+}
+
+.craft-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 46px -20px rgba(23, 20, 18, 0.14);
+}
+
+.craft-img-zoom {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .craft-img-zoom {
+  transform: scale(1.055);
+}
+
+/* Luxury Editorial Header & Scroll Glass State */
+.dc-editorial-header {
+  background: rgba(250, 248, 244, 0.86);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  transition: background-color 280ms ease, box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.dc-editorial-header.is-scrolled {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 38px -20px rgba(23, 20, 18, 0.14);
+}
+
+/* Animated Editorial Underline for Nav Links */
+.dc-nav-link {
+  position: relative;
+}
+
+.dc-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1.5px;
+  background-color: var(--dc-terracotta);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dc-nav-link:hover::after,
+.dc-nav-link[aria-current="page"]::after,
+.dc-nav-link[aria-expanded="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Pure CSS Visual Collection Mega-Dropdown (Hover + Keyboard Focus, Zero JS) */
+.dc-mega-trigger::before {
+  content: "";
+  position: absolute;
+  inset: -8px -6px -34px -6px;
+}
+
+.dc-mega-chevron {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dc-mega-panel {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(6px);
+  transition:
+    opacity 180ms cubic-bezier(0.22, 1, 0.36, 1) 120ms,
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1) 120ms,
+    visibility 0s linear 300ms;
+}
+
+.dc-editorial-header:has(.dc-mega-trigger:hover) .dc-mega-panel,
+.dc-editorial-header:has(.dc-mega-trigger:focus-visible) .dc-mega-panel,
+.dc-mega-panel:hover,
+.dc-mega-panel:focus-within {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition:
+    opacity 180ms cubic-bezier(0.22, 1, 0.36, 1) 0ms,
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1) 0ms,
+    visibility 0s linear 0ms;
+}
+
+.dc-editorial-header:has(.dc-mega-panel:hover) .dc-mega-trigger::after,
+.dc-editorial-header:has(.dc-mega-panel:focus-within) .dc-mega-trigger::after {
+  transform: scaleX(1);
+}
+
+.dc-editorial-header:has(.dc-mega-trigger:hover) .dc-mega-chevron,
+.dc-editorial-header:has(.dc-mega-panel:hover) .dc-mega-chevron,
+.dc-editorial-header:has(.dc-mega-panel:focus-within) .dc-mega-chevron {
+  transform: rotate(180deg);
+}
+
+/* Modern Floating Glass Header Shell (Minimal Checkout/Success Bar) */
+.dc-header-glass {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: 0 10px 34px -16px rgba(23, 20, 18, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Smooth Marquee Strip for Heritage Craft Guilds */
+@keyframes dcMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.dc-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: dcMarquee 36s linear infinite;
+}
+
+.dc-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dc-marquee-track {
+    animation: none;
+  }
+}
+
+input[type="range"].dc-range,
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--dc-terracotta);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.dc-toast {
+  animation: toastIn 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Semantic Breadcrumbs with CSS-generated decorative divider (Modern Web Guidance) */
+.dc-breadcrumb > ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dc-breadcrumb > ol > li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dc-breadcrumb > ol > li + li::before {
+  content: "/" / "";
+  color: rgba(107, 98, 88, 0.55);
+  font-weight: 400;
+}
+
+.dc-breadcrumb > ol > li > a:focus-visible {
+  position: relative;
+  z-index: 1;
+}
+
+@media (forced-colors: active) {
+  .dc-breadcrumb > ol > li > a[aria-current="page"] {
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 52" width="218" height="52" fill="none">
+  <g transform="translate(2, 4)">
+    <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#FAF8F4" />
+    <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#FAF8F4" />
+    <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#D7A855" opacity="0.92" />
+    <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#D7A855" opacity="0.92" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#E06D47" />
+    <circle cx="22" cy="20.4" r="1.75" fill="#FAF8F4" />
+    <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#D7A855" />
+  </g>
+  <text x="54" y="30" font-family="'Cormorant Garamond', Georgia, serif" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#FAF8F4">
+    Deshi<tspan font-style="italic" font-weight="500" fill="#D7A855">Craft</tspan>
+  </text>
+  <text x="55" y="45" font-family="'Manrope', system-ui, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.5" fill="#FAF8F4" fill-opacity="0.65">
+    BENGAL CRAFT ATELIER
+  </text>
+</svg>

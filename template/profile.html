@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Account &amp; Shop Profile — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+    <!-- LUXURY CENTERED-LOGO EDITORIAL HEADER (Aesop / Sabyasachi Style) -->
+    <header class="sticky top-0 z-40 dc-editorial-header border-b border-stone/80">
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="h-[78px] grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+          <!-- Left: Minimal Nav Links & Mobile Trigger -->
+          <div class="flex items-center gap-4">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+              aria-label="Toggle navigation menu"
+              class="lg:hidden inline-flex items-center justify-center size-10 -ml-2 rounded-full text-ink hover:bg-sand transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 stroke-[1.6]"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+            </button>
+
+            <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-7">
+              <a href="./index.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Home</a><a href="./products.html" class="dc-nav-link dc-mega-trigger inline-flex items-center gap-1 text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium"><span>Collection</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="dc-mega-chevron size-3.5 opacity-70"><path d="m6 9 6 6 6-6" /></svg></a><a href="./create.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Add Craft</a><a href="./manageList.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Inventory</a><a href="./bookings.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Orders</a>
+            </nav>
+          </div>
+
+          <!-- Center: Sculpted DeshiCraft Crown Logo -->
+          <a href="./index.html" class="justify-self-center flex items-center gap-3 group">
+            <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+                <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#122B23" />
+                <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#122B23" />
+                <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#A63D1E" />
+                <circle cx="22" cy="20.4" r="1.75" fill="#C4903A" />
+                <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#C4903A" />
+              </svg>
+            </span>
+            <span class="leading-none">
+              <span class="block font-display text-[1.75rem] font-semibold tracking-[-0.025em] text-ink">Deshi<span class="italic font-medium text-terracotta">Craft</span></span>
+              <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-muted mt-1">Bengal Craft Atelier</span>
+            </span>
+          </a>
+
+          <!-- Right: Open Minimal Actions with 1px Hairlines -->
+          <div class="flex items-center justify-end gap-1 sm:gap-1.5">
+            <button
+              type="button"
+              commandfor="dc-quick-search" command="show-modal"
+              aria-label="Search crafts (⌘K)"
+              title="Search crafts (⌘K)"
+              class="inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            </button>
+
+            <button
+              type="button"
+              aria-pressed="false"
+              class="hidden sm:inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-semibold text-muted hover:bg-sand hover:text-ink transition-colors cursor-pointer"
+            >
+              <span>EN</span>
+            </button>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./wishlist.html" aria-label="Wishlist" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-brass text-white text-[9px] font-bold flex items-center justify-center tabular-nums">4</span>
+            </a>
+
+            <a href="./cart.html" aria-label="Craft Bag" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-terracotta text-white text-[9px] font-bold flex items-center justify-center tabular-nums">3</span>
+            </a>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./profile.html" class="hidden sm:inline-flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-sand transition-colors" aria-label="Artisan Profile">
+              <span class="size-7 rounded-full bg-forest text-ivory text-[11px] font-bold flex items-center justify-center">HR</span>
+              <span class="text-xs font-semibold text-ink hidden md:inline">Studio</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Craft Collection Mega-Dropdown -->
+        <div id="dc-collection-mega" class="dc-mega-panel max-lg:hidden absolute inset-x-0 top-full pt-2 px-4 sm:px-6 lg:px-8 z-50">
+          <div class="mx-auto max-w-5xl rounded-3xl bg-linen/98 backdrop-blur-2xl border border-stone shadow-[0_32px_70px_-20px_rgba(23,20,18,0.18)] p-6 lg:p-7">
+            <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+              <!-- 6 Visual Craft Category Cards -->
+              <div class="lg:col-span-8 space-y-4">
+                <div class="flex items-center justify-between border-b border-stone/80 pb-3">
+                  <p class="text-[10.5px] font-bold uppercase tracking-[0.22em] text-terracotta">Shop by Craft Heritage</p>
+                  <a href="./products.html" class="text-xs font-semibold text-ink hover:text-terracotta transition-colors">View All Collection →</a>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-2.5">
+                  <a href="./products.html?category=jamdani" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jamdani/jamdani-01.jpg" alt="Jamdani &amp; Sarees" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jamdani &amp; Sarees</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sonargaon &amp; Tangail · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=kantha" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/kantha/kantha-01.jpg" alt="Nakshi Kantha" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Nakshi Kantha</p>
+                      <p class="text-[11px] text-muted mt-0.5">Jamalpur &amp; Jessore · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=pottery" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/pottery/pottery-01.jpg" alt="Pottery &amp; Clay" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Pottery &amp; Clay</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhamrai &amp; Rajshahi · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=bamboo" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/bamboo/bamboo-01.jpg" alt="Bamboo &amp; Cane" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Bamboo &amp; Cane</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sylhet &amp; Hill Tracts · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jute" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jute/jute-01.jpg" alt="Jute Crafts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jute Crafts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Faridpur &amp; Pabna · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jewelry" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jewelry/jewelry-01.jpg" alt="Handmade Jewelry &amp; Gifts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Handmade Jewelry &amp; Gifts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhaka &amp; Nationwide · 10 pieces</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Editorial Gift Spotlight -->
+              <a href="./details.html" class="lg:col-span-4 group relative rounded-2xl overflow-hidden bg-sand min-h-[210px] flex flex-col justify-end p-5">
+                <img src="../data/images/jewelry/jewelry-02.jpg" alt="Poush Curated Bengal Artisan Gift Box" fetchpriority="low" loading="lazy" width="320" height="240" class="absolute inset-0 w-full h-full object-cover craft-img-zoom" />
+                <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 to-transparent"></div>
+                <div class="relative z-10 text-ivory space-y-1">
+                  <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brass">Scheduled Gifting</span>
+                  <p class="font-display text-2xl font-medium leading-tight">Poush Curated Bengal Artisan Gift Box</p>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-ivory/90 group-hover:text-brass pt-1 transition-colors">
+                    Discover Gift Box <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Mobile Drawer -->
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-stone/80 py-4 space-y-1.5">
+          <a href="./index.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Home</a><a href="./products.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Collection</a><a href="./create.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Add Craft</a><a href="./manageList.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Inventory</a><a href="./bookings.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Orders</a>
+          <div class="pt-3 mt-2 border-t border-stone flex items-center gap-2">
+            <a href="./login.html" class="flex-1 text-center py-2.5 rounded-full border border-stone text-xs font-bold">Sign In</a>
+            <a href="./register.html" class="flex-1 text-center py-2.5 rounded-full bg-ink text-ivory text-xs font-bold">Join Guild</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+      <!-- Full-Bleed Editorial Profile Banner Header -->
+      <section class="relative rounded-3xl border border-stone/70 overflow-hidden bg-ink min-h-[270px] sm:min-h-[310px] flex flex-col justify-between shadow-[0_24px_60px_-24px_rgba(23,20,18,0.32)]">
+        <!-- Full-Card Cover Image -->
+        <img
+          src="./assets/images/artisan-studio.jpg"
+          alt="Shop cover banner"
+          fetchpriority="high"
+          width="1024"
+          height="360"
+          class="absolute inset-0 w-full h-full object-cover object-center"
+        />
+
+        <!-- Smooth Bottom-to-Top Dark Gradient Blend for Crisp Text Legibility -->
+        <div
+          aria-hidden="true"
+          class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/60 to-ink/15"
+        ></div>
+
+        <!-- Top Bar: Banner Update Action -->
+        <div class="relative z-10 flex items-center justify-end p-5 sm:p-6">
+          <button
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-full bg-ink/45 backdrop-blur-md border border-white/25 px-3.5 py-1.5 text-xs font-semibold text-ivory hover:bg-terracotta hover:border-terracotta transition-colors shadow-sm cursor-pointer"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M16 5h6" /><path d="M19 2v6" /><path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /><circle cx="9" cy="9" r="2" /></svg> Update Shop Banner
+          </button>
+        </div>
+
+        <!-- Bottom Overlaid Identity & Actions -->
+        <div class="relative z-10 px-6 sm:px-8 pb-7 pt-12 sm:pt-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-end gap-4 sm:gap-5">
+              <!-- Avatar / Shop Crest -->
+              <div class="relative shrink-0 self-start">
+                <div class="size-20 sm:size-24 rounded-2xl bg-terracotta text-ivory border-2 border-white/80 shadow-xl flex items-center justify-center font-display text-3xl sm:text-4xl font-medium tracking-[-0.02em]">
+                  HR
+                </div>
+                <button
+                  type="button"
+                  aria-label="Update profile photo"
+                  class="absolute -bottom-1.5 -right-1.5 size-8 rounded-full bg-linen border border-stone text-ink hover:bg-terracotta hover:text-ivory hover:border-terracotta shadow-md flex items-center justify-center transition-colors cursor-pointer"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /><circle cx="12" cy="13" r="3" /></svg>
+                </button>
+              </div>
+
+              <!-- Name, Role Badge & Meta -->
+              <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3 py-0.5 text-[11px] font-bold tracking-wide text-ivory">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5 text-brass"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></svg>
+                    Artisan / Shop Owner
+                  </span>
+                  <span class="text-xs font-medium text-ivory/80">Sonargaon Weavers Guild</span>
+                </div>
+                <h1 class="font-display text-3xl sm:text-[2.6rem] font-medium tracking-[-0.02em] text-ivory leading-[1.08]">
+                  Ustad Habibur Rahman
+                </h1>
+                <p class="text-xs text-ivory/80 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span class="inline-flex items-center gap-1.5 font-mono text-[11.5px]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5 text-ivory/70"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+                    habibur@sonargaonweavers.com.bd
+                  </span>
+                  <span class="text-white/35" aria-hidden="true">•</span>
+                  <span>Click any pencil icon below to inline edit</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Action Pills -->
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <a
+                href="./create.html"
+                class="inline-flex items-center gap-1.5 rounded-full bg-terracotta px-5 py-2.5 text-xs font-bold uppercase tracking-[0.12em] text-ivory hover:bg-terracotta-dark transition-colors shadow-lg shadow-black/25"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="M12 5v14" /></svg> Add Product
+              </a>
+              <a
+                href="./manageList.html"
+                class="inline-flex items-center gap-1.5 rounded-full bg-white/12 backdrop-blur-md border border-white/30 px-5 py-2.5 text-xs font-bold uppercase tracking-[0.12em] text-ivory hover:bg-ivory hover:text-ink transition-colors"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" /><path d="m7.5 4.27 9 5.15" /></svg> Manage Products
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hint Bar for Inline Edit -->
+      <div class="rounded-2xl border border-brass/35 bg-brass-soft/55 px-5 py-3.5 flex items-center gap-3 text-xs sm:text-sm text-ink">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-terracotta shrink-0"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></svg>
+        <p><strong>Live Inline Editing:</strong> Click any text or the <strong>pencil icon</strong> beside a field below to edit directly in place, then click <strong>Save</strong>.</p>
+      </div>
+
+      <!-- Role-Separated Profile Views (Artisan / Shop Owner vs Customer) -->
+      <section class="space-y-6">
+        <div role="tablist" aria-label="Profile role views" class="inline-flex rounded-2xl border border-stone bg-linen p-1.5 gap-1">
+          <button
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-owner-profile"
+            class="rounded-xl border-b-2 border-terracotta bg-linen px-5 py-2.5 text-sm font-semibold text-ink cursor-pointer"
+          >
+            Artisan / Shop Owner Profile
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-customer-profile"
+            class="rounded-xl border-b-2 border-transparent px-5 py-2.5 text-sm font-semibold text-muted hover:text-ink cursor-pointer"
+          >
+            Customer Account View
+          </button>
+        </div>
+
+        <!-- TAB 1: ARTISAN / SHOP OWNER (Personal Owner Info + Shop & Guild Details — NO Shipping/Billing clutter!) -->
+        <div id="panel-owner-profile" role="tabpanel" class="space-y-6">
+          <div class="grid md:grid-cols-12 gap-6 items-start">
+            <!-- Owner Personal Info -->
+            <div class="md:col-span-4 rounded-3xl border border-stone bg-linen p-6 space-y-5">
+              <div class="flex items-center gap-2.5 border-b border-stone pb-3.5">
+                <span class="size-9 rounded-xl bg-terracotta-soft text-terracotta flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg></span>
+                <h2 class="font-display text-xl font-medium text-ink">Owner Contact</h2>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Full Name</p>
+                <div class="flex items-center justify-between gap-2 group">
+                  <p class="text-sm font-medium text-ink cursor-pointer group-hover:text-terracotta">Ustad Habibur Rahman</p>
+                  <button type="button" aria-label="Edit Full Name" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <input type="text" class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm text-ink" />
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Business Phone</p>
+                <div class="flex items-center justify-between gap-2 group">
+                  <p class="text-sm font-mono text-ink cursor-pointer group-hover:text-terracotta">+880 1712-448910</p>
+                  <button type="button" aria-label="Edit Business Phone" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <input type="tel" class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm font-mono text-ink" />
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-1 pt-2 border-t border-stone/70">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Account Email</p>
+                <p class="text-sm font-mono text-muted">habibur@sonargaonweavers.com.bd</p>
+              </div>
+            </div>
+
+            <!-- Shop & Guild Details -->
+            <div class="md:col-span-8 rounded-3xl border border-stone bg-linen p-6 sm:p-8 space-y-6">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-stone pb-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-terracotta">Artisan Storefront Settings</span>
+                  <h2 class="font-display text-2xl sm:text-[1.75rem] font-medium tracking-[-0.015em] text-ink mt-0.5">Shop &amp; Guild Details</h2>
+                </div>
+                <a href="./shop-details.html?shop=sonargaon" class="text-xs font-semibold text-forest underline underline-offset-4 hover:text-terracotta">Preview Public Shop →</a>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="rounded-2xl border border-stone bg-ivory/70 p-4 space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Shop / Boutique Name</p>
+                  <div class="flex items-center justify-between gap-2 group">
+                    <p class="font-display text-lg font-semibold text-ink cursor-pointer group-hover:text-terracotta">Sonargaon Weavers Guild</p>
+                    <button type="button" aria-label="Edit Shop Name" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                    </button>
+                  </div>
+                  <div class="hidden space-y-2 pt-1">
+                    <input type="text" class="w-full rounded-xl border border-terracotta bg-linen px-3 py-2 text-sm text-ink" />
+                    <div class="flex gap-2">
+                      <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                      <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl border border-stone bg-ivory/70 p-4 space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Craft Specialty</p>
+                  <div class="flex items-center justify-between gap-2 group">
+                    <p class="text-sm font-medium text-ink cursor-pointer group-hover:text-terracotta">Dhakai Jamdani &amp; Fine Muslin Handloom</p>
+                    <button type="button" aria-label="Edit Craft Specialty" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                    </button>
+                  </div>
+                  <div class="hidden space-y-2 pt-1">
+                    <input type="text" class="w-full rounded-xl border border-terracotta bg-linen px-3 py-2 text-sm text-ink" />
+                    <div class="flex gap-2">
+                      <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                      <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sm:col-span-2 rounded-2xl border border-stone bg-ivory/70 p-4 space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Workshop &amp; Courier Pickup Location</p>
+                  <div class="flex items-center justify-between gap-2 group">
+                    <p class="text-sm font-medium text-ink cursor-pointer group-hover:text-terracotta">Noapara Jamdani Palli, Rupganj, Narayanganj</p>
+                    <button type="button" aria-label="Edit Workshop Pickup Location" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                    </button>
+                  </div>
+                  <div class="hidden space-y-2 pt-1">
+                    <input type="text" class="w-full rounded-xl border border-terracotta bg-linen px-3 py-2 text-sm text-ink" />
+                    <div class="flex gap-2">
+                      <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                      <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sm:col-span-2 rounded-2xl border border-stone bg-ivory/70 p-4 space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Artisan Story / Bio</p>
+                  <div class="flex items-start justify-between gap-3 group">
+                    <p class="text-sm text-muted leading-relaxed cursor-pointer group-hover:text-ink">
+                      A three-generation family handloom collective in Noapara Jamdani Palli preserving classic Mughal-era Jamdani motifs using 84-count and 100-count combed cotton-silk yarn and natural vegetable dyes.
+                    </p>
+                    <button type="button" aria-label="Edit Artisan Story" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer shrink-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                    </button>
+                  </div>
+                  <div class="hidden space-y-2 pt-1">
+                    <textarea rows="3" class="w-full rounded-xl border border-terracotta bg-linen px-3 py-2 text-sm text-ink"></textarea>
+                    <div class="flex gap-2">
+                      <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                      <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: CUSTOMER ACCOUNT VIEW (Personal Profile + Shipping Address + Billing Address) -->
+        <div id="panel-customer-profile" role="tabpanel" class="hidden space-y-6">
+          <div class="rounded-2xl border border-forest/20 bg-forest-soft px-5 py-3.5 text-xs sm:text-sm text-forest flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 shrink-0"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>
+            <p><strong>Customer View Template:</strong> Shown when a Normal User (Customer) visits <code class="font-mono">/profile</code>. Shipping &amp; Billing addresses remain empty by default for newly registered accounts.</p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <!-- Customer Personal Profile -->
+            <div class="rounded-2xl border border-stone bg-linen p-6 space-y-5">
+              <div class="flex items-center gap-2.5 border-b border-stone pb-3.5">
+                <span class="size-9 rounded-xl bg-terracotta-soft text-terracotta flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg></span>
+                <h2 class="font-display text-xl font-medium text-ink">Personal Profile</h2>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Full Name</p>
+                <div class="flex items-center justify-between gap-2 group">
+                  <p class="text-sm font-medium text-ink cursor-pointer group-hover:text-terracotta">Nusrat Tabassum</p>
+                  <button type="button" aria-label="Edit Customer Name" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <input type="text" class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm text-ink" />
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Phone Number</p>
+                <div class="flex items-center justify-between gap-2 group">
+                  <p class="text-sm font-mono text-ink cursor-pointer group-hover:text-terracotta">+880 1819-550120</p>
+                  <button type="button" aria-label="Edit Customer Phone" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <input type="tel" class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm font-mono text-ink" />
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Customer Shipping Address (Empty by default) -->
+            <div class="rounded-2xl border border-stone bg-linen p-6 space-y-5">
+              <div class="flex items-center gap-2.5 border-b border-stone pb-3.5">
+                <span class="size-9 rounded-xl bg-forest-soft text-forest flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></svg></span>
+                <h2 class="font-display text-xl font-medium text-ink">Shipping Address</h2>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Street Address &amp; Area</p>
+                <div class="flex items-start justify-between gap-2 group">
+                  <p class="text-sm italic text-[#8E857B] cursor-pointer group-hover:text-terracotta">Not provided yet — click pencil to add</p>
+                  <button type="button" aria-label="Edit Shipping Address" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <textarea rows="3" placeholder="House, Road, Block, Thana, District..." class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm text-ink"></textarea>
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Postal Code</p>
+                <div class="flex items-center justify-between gap-2 group">
+                  <p class="text-sm italic text-[#8E857B] cursor-pointer group-hover:text-terracotta">Not provided yet</p>
+                  <button type="button" aria-label="Edit Shipping Postal Code" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <input type="text" inputmode="numeric" placeholder="e.g., 1213" class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm font-mono text-ink" />
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Customer Billing Address (Empty by default) -->
+            <div class="rounded-2xl border border-stone bg-linen p-6 space-y-5">
+              <div class="flex items-center gap-2.5 border-b border-stone pb-3.5">
+                <span class="size-9 rounded-xl bg-brass-soft text-brass flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" /><path d="M14 8H8" /><path d="M16 12H8" /><path d="M13 16H8" /></svg></span>
+                <h2 class="font-display text-xl font-medium text-ink">Billing Address</h2>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-muted">Billing Street &amp; City</p>
+                <div class="flex items-start justify-between gap-2 group">
+                  <p class="text-sm italic text-[#8E857B] cursor-pointer group-hover:text-terracotta">Not provided yet — click pencil to add</p>
+                  <button type="button" aria-label="Edit Billing Address" class="p-1.5 rounded-lg text-muted hover:bg-sand hover:text-terracotta cursor-pointer shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg>
+                  </button>
+                </div>
+                <div class="hidden space-y-2 pt-1">
+                  <textarea rows="3" placeholder="Enter billing address for PDF invoices..." class="w-full rounded-xl border border-terracotta bg-ivory px-3 py-2 text-sm text-ink"></textarea>
+                  <div class="flex gap-2">
+                    <button type="button" class="rounded-lg bg-forest px-3 py-1.5 text-xs font-semibold text-ivory cursor-pointer">Save</button>
+                    <button type="button" class="rounded-lg border border-stone px-3 py-1.5 text-xs font-semibold text-muted cursor-pointer">Cancel</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- NATIVE <dialog>: MODERN CMD+K QUICK CRAFT SEARCH -->
+    <dialog id="dc-quick-search" closedby="any" aria-labelledby="quick-search-title" class="w-[min(92vw,36rem)] rounded-3xl p-0 overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-stone bg-linen">
+        <h1 id="quick-search-title" class="visually-hidden">Quick Search Crafts</h1>
+        <search>
+          <form action="./products.html" method="GET" class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 text-terracotta shrink-0"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            <label for="cmd-search-input" class="visually-hidden">Search DeshiCraft</label>
+            <input
+              id="cmd-search-input"
+              name="q"
+              type="search"
+              autofocus
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="Search Jamdani, Nakshi Kantha, Terracotta, Shops..."
+              class="w-full py-2 text-base bg-transparent text-ink placeholder:text-muted/70 focus:outline-none"
+            />
+            <button type="submit" class="rounded-full bg-forest px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-ivory hover:bg-terracotta transition-colors cursor-pointer shrink-0">Search</button>
+            <button type="button" commandfor="dc-quick-search" command="close" aria-label="Close search" class="size-8 rounded-full border border-stone text-muted hover:text-ink flex items-center justify-center cursor-pointer shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+            </button>
+          </form>
+        </search>
+      </div>
+      <div class="p-5 bg-ivory space-y-4">
+        <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Popular Craft Searches</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="./products.html?category=jamdani" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhakai Jamdani</a>
+          <a href="./products.html?category=kantha" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Nakshi Kantha</a>
+          <a href="./products.html?category=pottery" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhamrai Pottery</a>
+          <a href="./products.html?category=bamboo" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Sylhet Bamboo</a>
+          <a href="./products.html?category=jute" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Golden Jute</a>
+          <a href="./shops.html" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-forest hover:border-forest transition-colors">Browse All Artisan Shops →</a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

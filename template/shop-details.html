@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <title>Sonargaon Weavers Guild — Artisan Shop — DeshiCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+        --font-sans: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+        --font-bengali: "Hind Siliguri", sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, monospace;
+        --color-ivory: #FAF8F4;
+        --color-linen: #FFFFFF;
+        --color-sand: #F3EDE4;
+        --color-stone: #E8E0D5;
+        --color-terracotta: #A63D1E;
+        --color-terracotta-dark: #842D14;
+        --color-terracotta-soft: #FBF1ED;
+        --color-forest: #122B23;
+        --color-forest-soft: #EBF2EF;
+        --color-brass: #B88636;
+        --color-brass-soft: #FBF5E8;
+        --color-ink: #171412;
+        --color-muted: #6B6258;
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+    <!-- LUXURY CENTERED-LOGO EDITORIAL HEADER -->
+    <header class="sticky top-0 z-40 dc-editorial-header border-b border-stone/80">
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="h-[78px] grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+          <!-- Left: Minimal Nav Links & Mobile Trigger -->
+          <div class="flex items-center gap-4">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+              aria-label="Toggle navigation menu"
+              class="lg:hidden inline-flex items-center justify-center size-10 -ml-2 rounded-full text-ink hover:bg-sand transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 stroke-[1.6]"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+            </button>
+
+            <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-7">
+              <a href="./index.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Home</a><a href="./products.html" class="dc-nav-link dc-mega-trigger inline-flex items-center gap-1 text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium"><span>Collection</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="dc-mega-chevron size-3.5 opacity-70"><path d="m6 9 6 6 6-6" /></svg></a><a href="./shops.html" aria-current="page" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-ink font-semibold">Shops</a><a href="./bookings.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Orders</a><a href="./about.html" class="dc-nav-link text-[13px] tracking-[0.01em] transition-colors text-muted hover:text-ink font-medium">Heritage</a>
+            </nav>
+          </div>
+
+          <!-- Center: Sculpted DeshiCraft Crown Logo -->
+          <a href="./index.html" class="justify-self-center flex items-center gap-3 group">
+            <span class="size-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <svg viewBox="0 0 44 44" class="size-10" fill="none" aria-hidden="true">
+                <path d="M19.8 34.4 C11.2 33.4 5.2 26.8 4.2 16.4 C10.4 17.6 14.9 21.8 16.6 27.6 C17.4 30.4 18.4 32.8 19.8 34.4 Z" fill="#122B23" />
+                <path d="M24.2 34.4 C32.8 33.4 38.8 26.8 39.8 16.4 C33.6 17.6 29.1 21.8 27.4 27.6 C26.6 30.4 25.6 32.8 24.2 34.4 Z" fill="#122B23" />
+                <path d="M16.2 24.4 C12.4 19.8 10.6 14.2 11.4 9.2 C14.9 11.5 17.1 15.6 17.4 20.6 C17.4 22.1 17.0 23.4 16.2 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path d="M27.8 24.4 C31.6 19.8 33.4 14.2 32.6 9.2 C29.1 11.5 26.9 15.6 26.6 20.6 C26.6 22.1 27.0 23.4 27.8 24.4 Z" fill="#C4903A" opacity="0.9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M22 3.5 C26.4 10.2 28.4 16.4 28.4 22.0 C28.4 27.0 25.7 30.8 22 32.8 C18.3 30.8 15.6 27.0 15.6 22.0 C15.6 16.4 17.6 10.2 22 3.5 Z M22 14.6 L25.3 20.4 L22 26.2 L18.7 20.4 Z" fill="#A63D1E" />
+                <circle cx="22" cy="20.4" r="1.75" fill="#C4903A" />
+                <path d="M10.5 36.2 C15.2 40.0 28.8 40.0 33.5 36.2 C28.6 37.8 15.4 37.8 10.5 36.2 Z" fill="#C4903A" />
+              </svg>
+            </span>
+            <span class="leading-none">
+              <span class="block font-display text-[1.75rem] font-semibold tracking-[-0.025em] text-ink">Deshi<span class="italic font-medium text-terracotta">Craft</span></span>
+              <span class="block text-[8.5px] font-bold uppercase tracking-[0.26em] text-muted mt-1">Bengal Craft Atelier</span>
+            </span>
+          </a>
+
+          <!-- Right: Open Minimal Actions with 1px Hairlines -->
+          <div class="flex items-center justify-end gap-1 sm:gap-1.5">
+            <button
+              type="button"
+              commandfor="dc-quick-search" command="show-modal"
+              aria-label="Search crafts (⌘K)"
+              title="Search crafts (⌘K)"
+              class="inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            </button>
+
+            <button
+              type="button"
+              aria-pressed="false"
+              class="hidden sm:inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-semibold text-muted hover:bg-sand hover:text-ink transition-colors cursor-pointer"
+            >
+              <span>EN</span>
+            </button>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./wishlist.html" aria-label="Wishlist" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-brass text-white text-[9px] font-bold flex items-center justify-center tabular-nums">4</span>
+            </a>
+
+            <a href="./cart.html" aria-label="Craft Bag" class="relative inline-flex items-center justify-center size-9 rounded-full text-ink hover:bg-sand hover:text-terracotta transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-[18px] stroke-[1.6]"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+              <span class="absolute top-0.5 right-0.5 min-w-4 h-4 px-1 rounded-full bg-terracotta text-white text-[9px] font-bold flex items-center justify-center tabular-nums">3</span>
+            </a>
+
+            <span class="hidden sm:block w-px h-4 bg-stone mx-1" aria-hidden="true"></span>
+
+            <a href="./profile.html" class="hidden sm:inline-flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full hover:bg-sand transition-colors" aria-label="Account Profile">
+              <span class="size-7 rounded-full bg-forest text-ivory text-[11px] font-bold flex items-center justify-center">AR</span>
+              <span class="text-xs font-semibold text-ink hidden md:inline">Amina</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Craft Collection Mega-Dropdown -->
+        <div id="dc-collection-mega" class="dc-mega-panel max-lg:hidden absolute inset-x-0 top-full pt-2 px-4 sm:px-6 lg:px-8 z-50">
+          <div class="mx-auto max-w-5xl rounded-3xl bg-linen/98 backdrop-blur-2xl border border-stone shadow-[0_32px_70px_-20px_rgba(23,20,18,0.18)] p-6 lg:p-7">
+            <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+              <!-- 6 Visual Craft Category Cards -->
+              <div class="lg:col-span-8 space-y-4">
+                <div class="flex items-center justify-between border-b border-stone/80 pb-3">
+                  <p class="text-[10.5px] font-bold uppercase tracking-[0.22em] text-terracotta">Shop by Craft Heritage</p>
+                  <a href="./products.html" class="text-xs font-semibold text-ink hover:text-terracotta transition-colors">View All Collection →</a>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-2.5">
+                  <a href="./products.html?category=jamdani" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jamdani/jamdani-01.jpg" alt="Jamdani &amp; Sarees" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jamdani &amp; Sarees</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sonargaon &amp; Tangail · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=kantha" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/kantha/kantha-01.jpg" alt="Nakshi Kantha" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Nakshi Kantha</p>
+                      <p class="text-[11px] text-muted mt-0.5">Jamalpur &amp; Jessore · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=pottery" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/pottery/pottery-01.jpg" alt="Pottery &amp; Clay" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Pottery &amp; Clay</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhamrai &amp; Rajshahi · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=bamboo" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/bamboo/bamboo-01.jpg" alt="Bamboo &amp; Cane" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Bamboo &amp; Cane</p>
+                      <p class="text-[11px] text-muted mt-0.5">Sylhet &amp; Hill Tracts · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jute" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jute/jute-01.jpg" alt="Jute Crafts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Jute Crafts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Faridpur &amp; Pabna · 10 pieces</p>
+                    </div>
+                  </a>
+                  <a href="./products.html?category=jewelry" class="group flex items-center gap-3.5 rounded-2xl p-2 hover:bg-ivory transition-colors">
+                    <img src="../data/images/jewelry/jewelry-01.jpg" alt="Handmade Jewelry &amp; Gifts" fetchpriority="low" loading="lazy" width="52" height="60" class="w-13 h-15 rounded-xl object-cover bg-sand shrink-0" />
+                    <div class="min-w-0">
+                      <p class="text-sm font-semibold text-ink group-hover:text-terracotta transition-colors">Handmade Jewelry &amp; Gifts</p>
+                      <p class="text-[11px] text-muted mt-0.5">Dhaka &amp; Nationwide · 10 pieces</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Editorial Gift Spotlight -->
+              <a href="./details.html" class="lg:col-span-4 group relative rounded-2xl overflow-hidden bg-sand min-h-[210px] flex flex-col justify-end p-5">
+                <img src="../data/images/jewelry/jewelry-02.jpg" alt="Poush Curated Bengal Artisan Gift Box" fetchpriority="low" loading="lazy" width="320" height="240" class="absolute inset-0 w-full h-full object-cover craft-img-zoom" />
+                <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 to-transparent"></div>
+                <div class="relative z-10 text-ivory space-y-1">
+                  <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brass">Scheduled Gifting</span>
+                  <p class="font-display text-2xl font-medium leading-tight">Poush Curated Bengal Artisan Gift Box</p>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-ivory/90 group-hover:text-brass pt-1 transition-colors">
+                    Discover Gift Box <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Mobile Drawer -->
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-stone/80 py-4 space-y-1.5">
+          <a href="./index.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Home</a><a href="./products.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Collection</a><a href="./shops.html" class="block px-3.5 py-2.5 rounded-xl text-sm bg-sand text-ink font-semibold">Shops</a><a href="./bookings.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Orders</a><a href="./about.html" class="block px-3.5 py-2.5 rounded-xl text-sm text-muted hover:bg-sand hover:text-ink font-medium">Heritage</a>
+          <div class="pt-3 mt-2 border-t border-stone flex items-center gap-2">
+            <a href="./login.html" class="flex-1 text-center py-2.5 rounded-full border border-stone text-xs font-bold">Sign In</a>
+            <a href="./register.html" class="flex-1 text-center py-2.5 rounded-full bg-ink text-ivory text-xs font-bold">Join Guild</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Breadcrumbs -->
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6 pb-4">
+        <nav aria-label="Breadcrumbs" class="dc-breadcrumb text-xs font-medium text-muted">
+          <ol>
+            <li><a href="./index.html" class="hover:text-terracotta hover:underline underline-offset-4 transition-colors">Home</a></li>
+            <li><a href="./shops.html" class="hover:text-terracotta hover:underline underline-offset-4 transition-colors">Artisan Shops</a></li>
+            <li><a href="./shop-details.html?shop=sonargaon" aria-current="page" class="text-ink font-semibold">Sonargaon Weavers Guild</a></li>
+          </ol>
+        </nav>
+      </div>
+
+      <!-- EDITORIAL SHOP STOREFRONT HERO -->
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-12">
+        <div class="rounded-3xl border border-stone bg-linen overflow-hidden shadow-[0_24px_60px_-28px_rgba(23,20,18,0.12)]">
+          <!-- Shop Cover Banner -->
+          <div class="relative h-56 sm:h-72 lg:h-80 bg-forest overflow-hidden">
+            <img
+              src="../data/images/jamdani/jamdani-01.jpg"
+              alt="Sonargaon Weavers Guild workshop and woven crafts"
+              fetchpriority="high"
+              width="1280"
+              height="420"
+              class="w-full h-full object-cover object-center"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/25 to-transparent"></div>
+            <div class="absolute top-5 left-5 sm:left-8 flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-forest/90 backdrop-blur-md px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-ivory">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5 text-brass"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></svg> GI Certified
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-linen/90 backdrop-blur-md px-3 py-1.5 text-[11px] font-semibold text-forest">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5 text-terracotta"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></svg> Verified Artisan Shop
+              </span>
+            </div>
+            <div class="absolute top-5 right-5 sm:right-8 flex items-center gap-2">
+              <button
+                type="button"
+                class="inline-flex items-center gap-1.5 rounded-full bg-linen/90 backdrop-blur-md px-3.5 py-1.5 text-xs font-semibold text-ink hover:bg-terracotta hover:text-ivory transition-colors cursor-pointer"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /><line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></svg>
+                <span>Share Shop</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Shop Identity & Key Metrics -->
+          <div class="px-6 sm:px-8 lg:px-10 pb-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <div class="flex flex-col sm:flex-row sm:items-end gap-5">
+                <div
+                  aria-hidden="true"
+                  class="relative z-10 -mt-10 sm:-mt-12 size-20 sm:size-24 rounded-2xl bg-forest text-ivory border-4 border-linen shadow-lg flex items-center justify-center font-display text-3xl sm:text-4xl font-semibold tracking-tight shrink-0 self-start"
+                >
+                  SW
+                </div>
+                <div class="pt-1 sm:pt-4 space-y-1.5">
+                  <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-terracotta">
+                    Dhakai Jamdani &amp; Fine Muslin Handloom
+                  </p>
+                  <h1 class="font-display text-3xl sm:text-5xl font-medium text-ink leading-[1.06] tracking-[-0.02em]">
+                    Sonargaon Weavers Guild
+                  </h1>
+                  <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm text-muted pt-0.5">
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-terracotta"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>
+                      <span>Noapara Jamdani Palli, Rupganj, Narayanganj</span>
+                    </span>
+                    <span class="text-stone hidden sm:inline">•</span>
+                    <span class="inline-flex items-center gap-1.5 font-semibold text-ink">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg>
+                      <span>4.9</span>
+                      <span class="font-normal text-muted">(148 verified reviews)</span>
+                    </span>
+                    <span class="text-stone hidden sm:inline">•</span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-forest"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg>
+                      <span>Est. 1998</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Shop Quick Stats -->
+              <div class="grid grid-cols-3 gap-3 sm:gap-4 shrink-0">
+                <div class="rounded-2xl border border-stone bg-ivory px-4 py-3 text-center">
+                  <p class="font-mono text-lg sm:text-xl font-bold text-ink tabular-nums">8</p>
+                  <p class="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-muted mt-0.5">Published</p>
+                </div>
+                <div class="rounded-2xl border border-stone bg-ivory px-4 py-3 text-center">
+                  <p class="font-mono text-lg sm:text-xl font-bold text-ink tabular-nums">18</p>
+                  <p class="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-muted mt-0.5">Artisans</p>
+                </div>
+                <div class="rounded-2xl border border-stone bg-ivory px-4 py-3 text-center">
+                  <p class="font-mono text-lg sm:text-xl font-bold text-forest tabular-nums">48h</p>
+                  <p class="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-muted mt-0.5">Dispatch</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Artisan Story & Workshop Info -->
+            <div class="mt-8 pt-8 border-t border-stone grid lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-8 space-y-3">
+                <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-terracotta">
+                  Artisan Story &amp; Heritage
+                </p>
+                <p class="text-sm sm:text-[15px] text-muted leading-[1.8]">
+                  A three-generation family handloom collective in Noapara Jamdani Palli preserving classic Mughal-era Jamdani motifs using 84-count and 100-count combed cotton-silk yarn and natural vegetable dyes.
+                </p>
+              </div>
+
+              <div class="lg:col-span-4 rounded-2xl border border-stone bg-ivory p-5 space-y-3 text-xs">
+                <h2 class="text-[11px] font-bold uppercase tracking-[0.18em] text-ink">
+                  Workshop &amp; Owner Details
+                </h2>
+                <dl class="space-y-2.5">
+                  <div class="flex items-start justify-between gap-3">
+                    <dt class="text-muted shrink-0">Master Artisan</dt>
+                    <dd class="font-semibold text-ink text-right">Ustad Habibur Rahman</dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-3">
+                    <dt class="text-muted shrink-0">Pickup / Studio</dt>
+                    <dd class="font-semibold text-ink text-right">Rupganj, Narayanganj</dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-3">
+                    <dt class="text-muted shrink-0">Craft Promise</dt>
+                    <dd class="font-semibold text-forest text-right">100% Handmade · Fair Trade</dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-3">
+                    <dt class="text-muted shrink-0">Custom Gifting</dt>
+                    <dd class="font-semibold text-ink text-right">Available on request</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="nakshi-stitch"></div></div>
+
+      <!-- SHOP PUBLISHED PRODUCTS CATALOG -->
+      <section id="shop-products" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-terracotta mb-2">
+              Shop Collection
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink tracking-[-0.02em]">
+              <span>Published Crafts from</span>
+              <span class="italic font-normal text-terracotta">Sonargaon Weavers Guild</span>
+            </h2>
+          </div>
+
+          <!-- Search & Sort inside Shop -->
+          <div class="flex flex-wrap items-center gap-3">
+            <search>
+              <form action="#shop-products" method="GET" class="flex items-center gap-2 rounded-full border border-stone bg-linen px-4 py-2 focus-within:border-terracotta transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 text-muted shrink-0"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+                <label for="shop-product-search" class="visually-hidden">Search in this shop</label>
+                <input
+                  id="shop-product-search"
+                  type="search"
+                  placeholder="Search in this shop..."
+                  class="w-40 sm:w-52 bg-transparent text-xs text-ink placeholder:text-muted/70 focus:outline-none"
+                />
+              </form>
+            </search>
+
+            <div class="flex items-center gap-2">
+              <label for="shop-sort-select" class="text-[11px] font-bold uppercase tracking-[0.14em] text-muted">Sort:</label>
+              <select id="shop-sort-select" class="rounded-full border border-stone bg-linen px-3.5 py-2 text-xs font-semibold text-ink cursor-pointer">
+                <option value="featured">Most Popular</option>
+                <option value="newest">Newest First</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 Published Product Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-11">
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-01.jpg" alt="Crimson Gold Dhakai Jamdani Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <span class="absolute top-3.5 left-3.5 rounded-full bg-ink/80 backdrop-blur-md text-ivory px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]">Only 1 Left</span>
+              <button type="button" aria-pressed="false" aria-label="Save Crimson Gold Dhakai Jamdani Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.9
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Crimson Gold Dhakai Jamdani Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳14,800</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-02.jpg" alt="Royal Indigo Silver Zari Jamdani Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <span class="absolute top-3.5 left-3.5 rounded-full bg-linen/88 backdrop-blur-md text-forest px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]">GI Heritage</span>
+              <button type="button" aria-pressed="true" aria-label="Save Royal Indigo Silver Zari Jamdani Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-terracotta-soft text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 fill-current"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.9
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Royal Indigo Silver Zari Jamdani Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳16,200</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-03.jpg" alt="Ivory &amp; Antique Gold Muslin Heritage Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <span class="absolute top-3.5 left-3.5 rounded-full bg-linen/88 backdrop-blur-md text-forest px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]">100-Count Muslin</span>
+              <button type="button" aria-pressed="false" aria-label="Save Ivory &amp; Antique Gold Muslin Heritage Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 5.0
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Ivory &amp; Antique Gold Muslin Heritage Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳21,500</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-04.jpg" alt="Emerald Forest Half-Silk Jamdani Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <button type="button" aria-pressed="false" aria-label="Save Emerald Forest Half-Silk Jamdani Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.8
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Emerald Forest Half-Silk Jamdani Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳13,400</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-05.jpg" alt="Mustard Haldi Cotton Jamdani Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <span class="absolute top-3.5 left-3.5 rounded-full bg-linen/88 backdrop-blur-md text-forest px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]">Festive Favorite</span>
+              <button type="button" aria-pressed="false" aria-label="Save Mustard Haldi Cotton Jamdani Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.8
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Mustard Haldi Cotton Jamdani Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳8,900</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-06.jpg" alt="Blush Rose &amp; Copper Zari Jamdani Dupatta" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <span class="absolute top-3.5 left-3.5 rounded-full bg-brass/95 text-white px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]">Gift Ready</span>
+              <button type="button" aria-pressed="false" aria-label="Save Blush Rose &amp; Copper Zari Jamdani Dupatta" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.9
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Blush Rose &amp; Copper Zari Jamdani Dupatta</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳5,450</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-07.jpg" alt="Charcoal Black &amp; Gold Festive Jamdani Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <button type="button" aria-pressed="false" aria-label="Save Charcoal Black &amp; Gold Festive Jamdani Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.9
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Charcoal Black &amp; Gold Festive Jamdani Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳15,600</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col">
+            <div class="relative rounded-2xl overflow-hidden bg-sand aspect-[3/4]">
+              <a href="./details.html" class="block w-full h-full">
+                <img src="../data/images/jamdani/jamdani-08.jpg" alt="Sky Blue &amp; White Tangail Tant Cotton Saree" loading="lazy" width="480" height="640" class="w-full h-full object-cover craft-img-zoom" />
+              </a>
+              <button type="button" aria-pressed="false" aria-label="Save Sky Blue &amp; White Tangail Tant Cotton Saree" class="absolute top-3.5 right-3.5 size-9 rounded-full bg-linen/85 backdrop-blur-md text-ink hover:text-terracotta flex items-center justify-center transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4 stroke-[1.7]"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+              </button>
+              <div class="absolute inset-x-3 bottom-3 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button type="button" class="w-full rounded-xl bg-linen/92 backdrop-blur-md py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink hover:bg-forest hover:text-ivory transition-colors shadow-lg cursor-pointer">
+                  + Quick Add to Bag
+                </button>
+              </div>
+            </div>
+            <div class="pt-4 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted truncate">Sonargaon Weavers Guild</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3 text-brass fill-brass"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> 4.7
+                </span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-ink leading-snug group-hover:text-terracotta transition-colors">
+                <a href="./details.html">Sky Blue &amp; White Tangail Tant Cotton Saree</a>
+              </h3>
+              <p class="font-mono text-sm font-semibold text-ink/90 tabular-nums pt-0.5">৳3,450</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Shop Catalog Pagination -->
+        <nav aria-label="Shop products pagination" class="mt-14 pt-8 border-t border-stone flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="text-xs font-medium text-muted">Showing <strong class="text-ink">1–8</strong> of <strong class="text-ink">8</strong> published pieces</p>
+          <div class="inline-flex items-center gap-1.5">
+            <button type="button" disabled aria-label="Previous page" class="size-10 rounded-full border border-stone text-muted/40 flex items-center justify-center cursor-not-allowed">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button type="button" aria-current="page" class="size-10 rounded-full bg-ink text-ivory text-xs font-bold">1</button>
+            <button type="button" disabled aria-label="Next page" class="size-10 rounded-full border border-stone text-muted/40 flex items-center justify-center cursor-not-allowed">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
+        </nav>
+      </section>
+
+      <!-- EXPLORE OTHER ARTISAN SHOPS -->
+      <section class="bg-sand/60 border-t border-stone py-14">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-4 mb-8">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-terracotta mb-1.5">More Verified Guilds</p>
+              <h2 class="font-display text-3xl font-medium text-ink">Explore Other Artisan Shops</h2>
+            </div>
+            <a href="./shops.html" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-forest hover:text-terracotta transition-colors">
+              All Shops <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-3.5"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </a>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <a href="./shop-details.html?shop=jamalpur" class="craft-card group rounded-2xl border border-stone bg-linen p-4 flex items-center gap-4">
+              <img src="../data/images/kantha/kantha-01.jpg" alt="Jamalpur Kantha Collective" loading="lazy" width="80" height="80" class="size-20 rounded-xl object-cover bg-sand shrink-0" />
+              <div class="min-w-0">
+                <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-terracotta">Jamalpur Sadar</p>
+                <h3 class="font-display text-xl font-semibold text-ink group-hover:text-terracotta transition-colors truncate">Jamalpur Kantha Collective</h3>
+                <p class="text-xs text-muted mt-0.5">10 pieces · 4.8 ★</p>
+              </div>
+            </a>
+
+            <a href="./shop-details.html?shop=dhamrai" class="craft-card group rounded-2xl border border-stone bg-linen p-4 flex items-center gap-4">
+              <img src="../data/images/pottery/pottery-01.jpg" alt="Dhamrai Clay Atelier" loading="lazy" width="80" height="80" class="size-20 rounded-xl object-cover bg-sand shrink-0" />
+              <div class="min-w-0">
+                <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-terracotta">Dhamrai, Dhaka</p>
+                <h3 class="font-display text-xl font-semibold text-ink group-hover:text-terracotta transition-colors truncate">Dhamrai Clay Atelier</h3>
+                <p class="text-xs text-muted mt-0.5">8 pieces · 4.9 ★</p>
+              </div>
+            </a>
+
+            <a href="./shop-details.html?shop=sylhet" class="craft-card group rounded-2xl border border-stone bg-linen p-4 flex items-center gap-4">
+              <img src="../data/images/bamboo/bamboo-01.jpg" alt="Sylhet Cane &amp; Bamboo Craft" loading="lazy" width="80" height="80" class="size-20 rounded-xl object-cover bg-sand shrink-0" />
+              <div class="min-w-0">
+                <p class="text-[10.5px] font-bold uppercase tracking-[0.14em] text-terracotta">Sreemangal, Sylhet</p>
+                <h3 class="font-display text-xl font-semibold text-ink group-hover:text-terracotta transition-colors truncate">Sylhet Cane &amp; Bamboo Craft</h3>
+                <p class="text-xs text-muted mt-0.5">10 pieces · 4.7 ★</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- LUXURY EDITORIAL FOOTER -->
+    <footer class="bg-linen border-t border-stone">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+          <p>© 2026 DeshiCraft · Reactive Accelerator Batch 5</p>
+          <div class="flex items-center gap-5">
+            <a href="./products.html" class="hover:text-terracotta transition-colors">Collection</a>
+            <a href="./shops.html" class="hover:text-terracotta transition-colors">Artisan Shops</a>
+            <a href="./about.html" class="hover:text-terracotta transition-colors">Our Heritage</a>
+            <a href="./bookings.html" class="hover:text-terracotta transition-colors">My Orders</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- NATIVE <dialog>: MODERN CMD+K QUICK CRAFT SEARCH -->
+    <dialog id="dc-quick-search" closedby="any" aria-labelledby="quick-search-title" class="w-[min(92vw,36rem)] rounded-3xl p-0 overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-stone bg-linen">
+        <h1 id="quick-search-title" class="visually-hidden">Quick Search Crafts</h1>
+        <search>
+          <form action="./products.html" method="GET" class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 text-terracotta shrink-0"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            <label for="cmd-search-input" class="visually-hidden">Search DeshiCraft</label>
+            <input
+              id="cmd-search-input"
+              name="q"
+              type="search"
+              autofocus
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="Search Jamdani, Nakshi Kantha, Terracotta, Shops..."
+              class="w-full py-2 text-base bg-transparent text-ink placeholder:text-muted/70 focus:outline-none"
+            />
+            <button type="submit" class="rounded-full bg-forest px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-ivory hover:bg-terracotta transition-colors cursor-pointer shrink-0">Search</button>
+            <button type="button" commandfor="dc-quick-search" command="close" aria-label="Close search" class="size-8 rounded-full border border-stone text-muted hover:text-ink flex items-center justify-center cursor-pointer shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+            </button>
+          </form>
+        </search>
+      </div>
+      <div class="p-5 bg-ivory space-y-4">
+        <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Popular Craft Searches</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="./products.html?category=jamdani" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhakai Jamdani</a>
+          <a href="./products.html?category=kantha" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Nakshi Kantha</a>
+          <a href="./products.html?category=pottery" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Dhamrai Pottery</a>
+          <a href="./products.html?category=bamboo" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Sylhet Bamboo</a>
+          <a href="./products.html?category=jute" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-ink hover:border-terracotta hover:text-terracotta transition-colors">Golden Jute</a>
+          <a href="./shops.html" class="rounded-full border border-stone bg-linen px-3.5 py-1.5 text-xs font-semibold text-forest hover:border-forest transition-colors">Browse All Artisan Shops →</a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
